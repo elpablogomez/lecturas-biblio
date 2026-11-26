@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bibliografía · Una pequeña historia de la filosofía (Nigel Warburton)</title>
+  <meta name="description" content="Guía de lectura navegable de los cuarenta capítulos de Una pequeña historia de la filosofía de Nigel Warburton: 158 fichas bibliográficas y enlaces directos." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-brand">
+        <p class="eyebrow">Guía de lectura · Nigel Warburton</p>
+        <h1 id="site-title">Autores y obras en <em>Una pequeña historia de la filosofía</em></h1>
+        <p id="site-subtitle" class="subtitle"></p>
+      </div>
+      <div class="header-actions">
+        <button id="btn-chapters-mobile" class="btn btn-secondary mobile-only" type="button" aria-expanded="false" aria-controls="chapters-sidebar">
+          Capítulos (40)
+        </button>
+        <button id="btn-info" class="btn btn-ghost" type="button" aria-expanded="false" aria-controls="edition-notes">
+          Notas de edición
+        </button>
+        <button id="btn-theme" class="btn btn-ghost" type="button" aria-label="Cambiar tema claro/oscuro" title="Cambiar tema">
+          <span id="theme-icon">☾</span>
+        </button>
+      </div>
+    </div>
+    <div id="edition-notes" class="edition-notes" hidden>
+      <div class="edition-notes-inner" id="edition-notes-content"></div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="chapters-sidebar" class="sidebar" aria-label="Índice por capítulo">
+      <div class="sidebar-header">
+        <h2>Índice por capítulo</h2>
+        <button id="btn-clear-chapter" class="btn-link" type="button" hidden>Ver todos</button>
+      </div>
+      <div class="sidebar-filter">
+        <input id="chapter-search" type="search" placeholder="Filtrar capítulo…" aria-label="Filtrar capítulos" />
+      </div>
+      <ul id="chapters-list" class="chapters-list"></ul>
+    </aside>
+
+    <main class="main-content">
+      <section class="controls" aria-label="Búsqueda y filtros">
+        <div class="search-box">
+          <label for="search-input" class="sr-only">Buscar en las 158 fichas</label>
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Buscar por autor, obra, capítulo, editorial, ISBN o nota… (atajo: /)"
+            autocomplete="off"
+          />
+          <button id="btn-clear-search" class="clear-search" type="button" aria-label="Limpiar búsqueda" hidden>✕</button>
+        </div>
+
+        <div id="section-pills" class="section-pills" role="tablist" aria-label="Secciones de la guía"></div>
+
+        <div class="status-bar">
+          <p id="results-status" class="results-status"></p>
+          <button id="btn-reset-all" class="btn-link" type="button" hidden>Restablecer filtros</button>
+        </div>
+      </section>
+
+      <div id="active-chapter-banner" class="chapter-banner" hidden>
+        <div>
+          <span class="chapter-banner-label" id="banner-ch-num"></span>
+          <h2 id="banner-ch-title"></h2>
+        </div>
+        <button id="btn-banner-clear" class="btn btn-secondary" type="button">Quitar filtro de capítulo</button>
+      </div>
+
+      <section id="entries-grid" class="entries-grid" aria-live="polite"></section>
+
+      <div id="empty-state" class="empty-state" hidden>
+        <p>No hay fichas que coincidan con los filtros actuales.</p>
+        <button id="btn-empty-reset" class="btn btn-secondary" type="button">Mostrar todas las fichas</button>
+      </div>
+    </main>
+  </div>
+
+  <button id="btn-back-top" class="back-top" type="button" aria-label="Volver arriba" hidden>↑ Arriba</button>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

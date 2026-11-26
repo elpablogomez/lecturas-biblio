@@ -1,0 +1,3544 @@
+{
+  "meta": {
+    "title": "Autores y obras en Una pequeña historia de la filosofía",
+    "subtitle": "Guía de lectura de los cuarenta capítulos de Nigel Warburton",
+    "notes": [
+      {
+        "text": "Las primeras 58 fichas reúnen las referencias textuales que aparecen por su nombre. El resto permite localizar fuentes como la carta de Epicuro o el artículo del violinista de Judith Jarvis Thomson, además de las obras de arte y los libros de autores que Warburton menciona de paso.",
+        "links": []
+      },
+      {
+        "text": "Edición de referencia. Traducción de Aleix Montoto, Galaxia Gutenberg, 2013. Se indica el capítulo para que las referencias sirvan también en lectores electrónicos. Se da prioridad a ediciones latinoamericanas y se enlaza el catálogo, el texto o el documento que permite localizarlas.",
+        "links": [
+          {
+            "label": "Ficha del libro",
+            "url": "https://www.galaxiagutenberg.com/producto/una-pequena-historia-de-la-filosofia/"
+          }
+        ]
+      }
+    ],
+    "totalEntries": 158,
+    "totalChapters": 40
+  },
+  "sections": [
+    {
+      "id": "obras-nombradas",
+      "title": "Obras nombradas en los capítulos",
+      "range": "1–58"
+    },
+    {
+      "id": "pasajes-sin-titulo",
+      "title": "Lecturas para los pasajes sin título",
+      "range": "59–110"
+    },
+    {
+      "id": "arte-y-referencias",
+      "title": "Arte y referencias editoriales",
+      "range": "111–122"
+    },
+    {
+      "id": "otros-autores",
+      "title": "Lecturas de otros autores mencionados",
+      "range": "123–158"
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "title": "El hombre que hacía preguntas",
+      "entryIds": [
+        1,
+        2,
+        59,
+        123
+      ]
+    },
+    {
+      "number": 2,
+      "title": "La verdadera felicidad",
+      "entryIds": [
+        3,
+        111,
+        123,
+        124
+      ]
+    },
+    {
+      "number": 3,
+      "title": "No sabemos nada",
+      "entryIds": [
+        60
+      ]
+    },
+    {
+      "number": 4,
+      "title": "El sendero del jardín",
+      "entryIds": [
+        4,
+        5,
+        61,
+        62
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Aprendiendo a despreocuparse",
+      "entryIds": [
+        6,
+        63,
+        64,
+        65,
+        66,
+        125
+      ]
+    },
+    {
+      "number": 6,
+      "title": "¿Quién maneja nuestros hilos?",
+      "entryIds": [
+        7,
+        8,
+        9,
+        10,
+        126,
+        127
+      ]
+    },
+    {
+      "number": 7,
+      "title": "La consolación de la filosofía",
+      "entryIds": [
+        11
+      ]
+    },
+    {
+      "number": 8,
+      "title": "La isla perfecta",
+      "entryIds": [
+        9,
+        12,
+        13,
+        14,
+        67
+      ]
+    },
+    {
+      "number": 9,
+      "title": "El zorro y el león",
+      "entryIds": [
+        15,
+        16
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Desagradable, brutal y breve",
+      "entryIds": [
+        9,
+        17
+      ]
+    },
+    {
+      "number": 11,
+      "title": "¿Y si estás soñando?",
+      "entryIds": [
+        18,
+        19,
+        68
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Hagan sus apuestas",
+      "entryIds": [
+        9,
+        20
+      ]
+    },
+    {
+      "number": 13,
+      "title": "El pulidor de lentes",
+      "entryIds": [
+        21,
+        69,
+        70,
+        128
+      ]
+    },
+    {
+      "number": 14,
+      "title": "El príncipe y el zapatero",
+      "entryIds": [
+        22,
+        23,
+        71,
+        129,
+        130,
+        131
+      ]
+    },
+    {
+      "number": 15,
+      "title": "El elefante en la habitación",
+      "entryIds": [
+        24,
+        72,
+        73,
+        74,
+        75,
+        76,
+        132
+      ]
+    },
+    {
+      "number": 16,
+      "title": "¿El mejor de los mundos posibles?",
+      "entryIds": [
+        25,
+        77,
+        78,
+        79,
+        112
+      ]
+    },
+    {
+      "number": 17,
+      "title": "El relojero imaginario",
+      "entryIds": [
+        26,
+        27
+      ]
+    },
+    {
+      "number": 18,
+      "title": "Nacido libre",
+      "entryIds": [
+        28
+      ]
+    },
+    {
+      "number": 19,
+      "title": "Realidad teñida de rosa",
+      "entryIds": [
+        29
+      ]
+    },
+    {
+      "number": 20,
+      "title": "¿Y si todo el mundo lo hiciera?",
+      "entryIds": [
+        9,
+        80,
+        81
+      ]
+    },
+    {
+      "number": 21,
+      "title": "Dicha práctica",
+      "entryIds": [
+        30,
+        82,
+        83,
+        84,
+        85,
+        123,
+        133
+      ]
+    },
+    {
+      "number": 22,
+      "title": "El búho de Minerva",
+      "entryIds": [
+        31,
+        86,
+        134
+      ]
+    },
+    {
+      "number": 23,
+      "title": "Atisbos de la realidad",
+      "entryIds": [
+        32,
+        33,
+        113,
+        135,
+        136,
+        137,
+        138,
+        139
+      ]
+    },
+    {
+      "number": 24,
+      "title": "Espacio para crecer",
+      "entryIds": [
+        1,
+        34,
+        35,
+        36,
+        87,
+        131,
+        140,
+        141,
+        142
+      ]
+    },
+    {
+      "number": 25,
+      "title": "Diseño poco inteligente",
+      "entryIds": [
+        9,
+        10,
+        36,
+        88,
+        89,
+        90,
+        91,
+        130,
+        143,
+        144,
+        145
+      ]
+    },
+    {
+      "number": 26,
+      "title": "Los sacrificios de la vida",
+      "entryIds": [
+        9,
+        10,
+        37,
+        38
+      ]
+    },
+    {
+      "number": 27,
+      "title": "Trabajadores del mundo, uníos",
+      "entryIds": [
+        28,
+        39,
+        92,
+        93,
+        94,
+        95
+      ]
+    },
+    {
+      "number": 28,
+      "title": "¿Y qué?",
+      "entryIds": [
+        40,
+        95,
+        96,
+        97,
+        123,
+        146
+      ]
+    },
+    {
+      "number": 29,
+      "title": "La muerte de Dios",
+      "entryIds": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        113,
+        123
+      ]
+    },
+    {
+      "number": 30,
+      "title": "Pensamientos disfrazados",
+      "entryIds": [
+        98,
+        99,
+        147
+      ]
+    },
+    {
+      "number": 31,
+      "title": "¿Está calvo el actual rey de Francia?",
+      "entryIds": [
+        48,
+        49,
+        100,
+        101,
+        148,
+        149
+      ]
+    },
+    {
+      "number": 32,
+      "title": "¡Bah! ¡Hurra!",
+      "entryIds": [
+        50
+      ]
+    },
+    {
+      "number": 33,
+      "title": "La angustia de la libertad",
+      "entryIds": [
+        51,
+        52,
+        53,
+        102
+      ]
+    },
+    {
+      "number": 34,
+      "title": "Hechizado por el lenguaje",
+      "entryIds": [
+        5,
+        7,
+        103
+      ]
+    },
+    {
+      "number": 35,
+      "title": "El hombre que no hacía preguntas",
+      "entryIds": [
+        54,
+        55,
+        114,
+        150
+      ]
+    },
+    {
+      "number": 36,
+      "title": "Aprendiendo de los errores",
+      "entryIds": [
+        56,
+        104,
+        130,
+        147,
+        151,
+        152,
+        153
+      ]
+    },
+    {
+      "number": 37,
+      "title": "El tren desbocado y el violinista no deseado",
+      "entryIds": [
+        105,
+        106,
+        107
+      ]
+    },
+    {
+      "number": 38,
+      "title": "Justicia por medio de la ignorancia",
+      "entryIds": [
+        57,
+        85,
+        154,
+        155,
+        156,
+        157
+      ]
+    },
+    {
+      "number": 39,
+      "title": "¿Pueden pensar los ordenadores?",
+      "entryIds": [
+        108,
+        109
+      ]
+    },
+    {
+      "number": 40,
+      "title": "Un tábano moderno",
+      "entryIds": [
+        58,
+        110,
+        158
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": 1,
+      "title": "Diálogos platónicos",
+      "sectionId": "obras-nombradas",
+      "author": "Platón",
+      "chaptersLabel": "Capítulos 1, 24",
+      "chapters": [
+        1,
+        24
+      ],
+      "citation": "Diálogos, 2 vols. México, Porrúa, 28.ª ed., 2003. Colección Sepan Cuantos, 13A y 13B.",
+      "note": "Warburton usa el nombre colectivo. Para seguir el juicio de Sócrates, ver también la Apología en la segunda parte de esta guía.",
+      "links": [
+        {
+          "label": "Universidad Autónoma de la Ciudad de México",
+          "url": "https://catalogo.uacm.edu.mx/bib/36108"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "La República",
+      "sectionId": "obras-nombradas",
+      "author": "Platón",
+      "chaptersLabel": "Capítulo 1",
+      "chapters": [
+        1
+      ],
+      "citation": "República. Buenos Aires, Eudeba, 1998. Traducción directa del griego de Antonio Camarero. ISBN 9789502307688.",
+      "note": "El libro VII contiene la alegoría de la caverna.",
+      "links": [
+        {
+          "label": "Eudeba",
+          "url": "https://eudeba.com.ar/productos/republica/"
+        },
+        {
+          "label": "biblioteca.usi.edu.ar",
+          "url": "https://biblioteca.usi.edu.ar/cgi-bin/koha/opac-detail.pl?biblionumber=185&shelfbrowse_itemnumber=238"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Ética a Nicómaco",
+      "sectionId": "obras-nombradas",
+      "author": "Aristóteles",
+      "chaptersLabel": "Capítulo 2",
+      "chapters": [
+        2
+      ],
+      "citation": "Ética nicomaquea. Buenos Aires, Colihue, 2007. Traducción del griego de Eduardo Sinnott. ISBN 9789505630172.",
+      "note": "El pasaje de la golondrina está en el libro I, capítulo 7.",
+      "links": [
+        {
+          "label": "Colihue",
+          "url": "https://colihue.com.ar/producto/etica-nicomaquea/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Sobre la naturaleza de las cosas",
+      "sectionId": "obras-nombradas",
+      "author": "Tito Lucrecio Caro",
+      "chaptersLabel": "Capítulo 4",
+      "chapters": [
+        4
+      ],
+      "citation": "De la naturaleza de las cosas. México, Universidad Nacional Autónoma de México (UNAM). Versión rítmica de Rubén Bonifaz Nuño. ISBN 9688370797.",
+      "note": "Es el poema latino que transmite la filosofía de Epicuro. El libro III trata el alma y la muerte.",
+      "links": [
+        {
+          "label": "UNAM",
+          "url": "https://www.iifilologicas.unam.mx/chiifl9/doku.php/de_la_naturaleza_de_las_cosas._de_rerum_natura"
+        },
+        {
+          "label": "Literatura en México",
+          "url": "https://www.elem.mx/institucion/editorial/961/254/"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Tractatus logico-philosophicus",
+      "sectionId": "obras-nombradas",
+      "author": "Ludwig Wittgenstein",
+      "chaptersLabel": "Capítulos 4, 34",
+      "chapters": [
+        4,
+        34
+      ],
+      "citation": "México, Procesos Editoriales Don José, 2024. Edición digital bilingüe, con traducción de Alejandro Tomasini Bassols e introducción de Bertrand Russell. ISBN 9786076950289.",
+      "note": "En el capítulo sobre Epicuro, la referencia a la muerte remite a la proposición 6.4311.",
+      "links": [
+        {
+          "label": "Agencia ISBN México",
+          "url": "https://isbnmexico.indautor.cerlalc.org/catalogo.php?mode=detalle&nt=417324"
+        },
+        {
+          "label": "Texto en la UNAM",
+          "url": "https://www.filosoficas.unam.mx/~tomasini/TRADUCCIONES/WITTGENSTEIN/Traduccion-TLP.pdf"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Sobre la vejez",
+      "sectionId": "obras-nombradas",
+      "author": "Marco Tulio Cicerón",
+      "chaptersLabel": "Capítulo 5",
+      "chapters": [
+        5
+      ],
+      "citation": "Catón el Mayor: de la vejez. México, UNAM, 2017. Edición y traducción de Julio Pimentel Álvarez.",
+      "note": "El título latino es Cato Maior de senectute.",
+      "links": [
+        {
+          "label": "UNAM",
+          "url": "https://divulgacion.humanidades.unam.mx/libros/cat%C3%B3n-el-mayor-de-la-vejez-bsgrm-2017"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Confesiones",
+      "sectionId": "obras-nombradas",
+      "author": "Agustín de Hipona",
+      "chaptersLabel": "Capítulos 6, 34",
+      "chapters": [
+        6,
+        34
+      ],
+      "citation": "Buenos Aires, Colihue, 2007. Traducción de Gustavo Piemonte. ISBN 9789505630301.",
+      "note": "El capítulo 34 recupera el pasaje sobre cómo aprende a hablar un niño (libro I, 8).",
+      "links": [
+        {
+          "label": "Colihue",
+          "url": "https://colihue.com.ar/producto/confesiones/"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "La ciudad de Dios",
+      "sectionId": "obras-nombradas",
+      "author": "Agustín de Hipona",
+      "chaptersLabel": "Capítulo 6",
+      "chapters": [
+        6
+      ],
+      "citation": "México, Porrúa, 16.ª ed., 2002. Introducción de Francisco Montes de Oca. Colección Sepan Cuantos, 59.",
+      "note": "",
+      "links": [
+        {
+          "label": "Universidad del Papaloapan",
+          "url": "https://biblioteca.unpa.edu.mx/bib/874"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "La Biblia",
+      "sectionId": "obras-nombradas",
+      "author": "Varios autores y tradiciones",
+      "chaptersLabel": "Capítulos 6, 8, 10, 12, 20, 25, 26",
+      "chapters": [
+        6,
+        8,
+        10,
+        12,
+        20,
+        25,
+        26
+      ],
+      "citation": "El Libro del Pueblo de Dios. La Biblia. Buenos Aires, Fundación Palabra de Vida. Traducción argentina de Armando J. Levoratti y Alfredo B. Trusso.",
+      "note": "Además de los libros de las dos fichas siguientes, los Diez Mandamientos remiten a Éxodo 20 o Deuteronomio 5, el leviatán a Job 40–41, y el buen samaritano a Lucas 10, 25–37.",
+      "links": [
+        {
+          "label": "Edición digital",
+          "url": "https://www.clerus.org/clerus/dati/2004-06/09-15/000intro.html"
+        },
+        {
+          "label": "Texto bíblico",
+          "url": "https://lasantabiblia.com.ar/biblia/pueblo-de-dios/"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Génesis",
+      "sectionId": "obras-nombradas",
+      "author": "Tradición bíblica hebrea",
+      "chaptersLabel": "Capítulos 6, 25, 26",
+      "chapters": [
+        6,
+        25,
+        26
+      ],
+      "citation": "En El Libro del Pueblo de Dios, la misma traducción argentina. Texto íntegro en castellano.",
+      "note": "Para la creación y el Edén, capítulos 1–3. Para Abraham e Isaac, capítulo 22.",
+      "links": [
+        {
+          "label": "Texto bíblico",
+          "url": "https://lasantabiblia.com.ar/biblia/pueblo-de-dios/"
+        },
+        {
+          "label": "Texto bíblico (2)",
+          "url": "https://www.vatican.va/archive/ESL0506/_P2.HTM"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "La consolación de la filosofía",
+      "sectionId": "obras-nombradas",
+      "author": "Anicio Manlio Severino Boecio",
+      "chaptersLabel": "Capítulo 7",
+      "chapters": [
+        7
+      ],
+      "citation": "México, Porrúa, 1986. Traducción de Alberto de Aguayo y prólogo de Gustave Bardy. Colección Sepan Cuantos, 487.",
+      "note": "",
+      "links": [
+        {
+          "label": "Universidad del Papaloapan",
+          "url": "https://biblioteca.unpa.edu.mx/bib/1816"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Proslogion",
+      "sectionId": "obras-nombradas",
+      "author": "Anselmo de Canterbury",
+      "chaptersLabel": "Capítulo 8",
+      "chapters": [
+        8
+      ],
+      "citation": "Buenos Aires, Aguilar, 1966. Volumen que reúne el Proslogion, la objeción de Gaunilo y la respuesta de Anselmo.",
+      "note": "Para el argumento sobre la existencia de Dios, capítulos II y III.",
+      "links": [
+        {
+          "label": "UCASAL",
+          "url": "https://bibliotecas.ucasal.edu.ar/opac_css/index.php?id=27044&lvl=notice_display"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Salmos",
+      "sectionId": "obras-nombradas",
+      "author": "Tradición bíblica hebrea",
+      "chaptersLabel": "Capítulo 8",
+      "chapters": [
+        8
+      ],
+      "citation": "En El Libro del Pueblo de Dios. Buenos Aires, Fundación Palabra de Vida.",
+      "note": "Anselmo alude al inicio del Salmo 14 (13 en la numeración grecolatina). Hay un paralelo en el Salmo 53 (52).",
+      "links": [
+        {
+          "label": "Texto bíblico",
+          "url": "https://lasantabiblia.com.ar/biblia/pueblo-de-dios/"
+        },
+        {
+          "label": "Edición digital",
+          "url": "https://www.clerus.org/clerus/dati/2004-06/09-15/000intro.html"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Summa Theologica",
+      "sectionId": "obras-nombradas",
+      "author": "Tomás de Aquino",
+      "chaptersLabel": "Capítulo 8",
+      "chapters": [
+        8
+      ],
+      "citation": "Suma teológica. Buenos Aires, Club de Lectores. Versión del equipo de Leonardo Castellani.",
+      "note": "Las cinco vías se encuentran en la primera parte, cuestión 2, artículo 3. El segundo enlace lleva directamente al pasaje en castellano.",
+      "links": [
+        {
+          "label": "Bibliografía de Castellani",
+          "url": "https://www.quenotelacuenten.org/wp-content/uploads/2018/06/Los-Papeles-de-Leonardo-Castellanirecon.pdf"
+        },
+        {
+          "label": "Texto de la Suma",
+          "url": "https://tomasdeaquino.org/suma-teologica/I_q2.htm"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "El príncipe",
+      "sectionId": "obras-nombradas",
+      "author": "Nicolás Maquiavelo",
+      "chaptersLabel": "Capítulo 9",
+      "chapters": [
+        9
+      ],
+      "citation": "Buenos Aires, Colihue, 2013. Traducción de Ivana Costa. ISBN 9789505630189.",
+      "note": "El capítulo XVIII contiene el ejemplo del zorro y el león.",
+      "links": [
+        {
+          "label": "Colihue",
+          "url": "https://colihue.com.ar/producto/el-principe/"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "La mandrágora",
+      "sectionId": "obras-nombradas",
+      "author": "Nicolás Maquiavelo",
+      "chaptersLabel": "Capítulo 9",
+      "chapters": [
+        9
+      ],
+      "citation": "En Textos literarios. Buenos Aires, Colihue, 2010. Traducción de Nora Hebe Sforza. ISBN 9789505630530.",
+      "note": "La edición reúne sus comedias Mandrágora y Clizia, además de otros escritos.",
+      "links": [
+        {
+          "label": "Colihue",
+          "url": "https://colihue.com.ar/producto/textos-literarios/"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Leviatán",
+      "sectionId": "obras-nombradas",
+      "author": "Thomas Hobbes",
+      "chaptersLabel": "Capítulo 10",
+      "chapters": [
+        10
+      ],
+      "citation": "México, Fondo de Cultura Económica (FCE). Traducción de Manuel Sánchez Sarto. ISBN 9789681602253.",
+      "note": "El capítulo XIII describe la vida en el estado de naturaleza.",
+      "links": [
+        {
+          "label": "FCE",
+          "url": "https://www.fondodeculturaeconomica.com/Ficha/9789681602253/F"
+        },
+        {
+          "label": "Gobierno de México",
+          "url": "https://catalogo.bibliotecasguanajuato.gob.mx/cgi-bin/koha/opac-detail.pl?biblionumber=73360"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Meditaciones",
+      "sectionId": "obras-nombradas",
+      "author": "René Descartes",
+      "chaptersLabel": "Capítulo 11",
+      "chapters": [
+        11
+      ],
+      "citation": "Meditaciones acerca de la filosofía primera, seguidas de las objeciones y respuestas. Bogotá, Universidad Nacional de Colombia, 2009. Edición de Jorge Aurelio Díaz. ISBN 9789587191394.",
+      "note": "También circula como Meditaciones metafísicas. El sueño y el genio maligno aparecen en la primera meditación.",
+      "links": [
+        {
+          "label": "Editorial UNAL",
+          "url": "https://portaldelibros.unal.edu.co/gpd-meditaciones-acerca-de-la-filosofyua-primera-9789587191394-67dc740a48572.html"
+        },
+        {
+          "label": "Vista de la edición",
+          "url": "https://api.pageplace.de/preview/DT0400.9789587752137_A25248946/preview-9789587752137_A25248946.pdf"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Discurso del método",
+      "sectionId": "obras-nombradas",
+      "author": "René Descartes",
+      "chaptersLabel": "Capítulo 11",
+      "chapters": [
+        11
+      ],
+      "citation": "Buenos Aires, Colihue, 2004. Edición bilingüe y traducción de Mario Caimi. ISBN 9789505630035.",
+      "note": "En la cuarta parte aparece la formulación francesa del «pienso, luego existo».",
+      "links": [
+        {
+          "label": "Colihue",
+          "url": "https://colihue.com.ar/producto/discurso-del-metodo/"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Pensées (Pensamientos)",
+      "sectionId": "obras-nombradas",
+      "author": "Blaise Pascal",
+      "chaptersLabel": "Capítulo 12",
+      "chapters": [
+        12
+      ],
+      "citation": "Pensamientos. Buenos Aires, Página/12 y Losada, 2004. ISBN 9875033529.",
+      "note": "La numeración de los fragmentos sobre la apuesta cambia con la edición.",
+      "links": [
+        {
+          "label": "Catálogo UMET",
+          "url": "https://catalogo.umet.edu.ar/cgi-bin/koha/opac-detail.pl?biblionumber=6468"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Ética",
+      "sectionId": "obras-nombradas",
+      "author": "Baruch Spinoza",
+      "chaptersLabel": "Capítulo 13",
+      "chapters": [
+        13
+      ],
+      "citation": "Ética demostrada según el orden geométrico. Buenos Aires, Colihue. Traducción de Mario Caimi. ISBN 9789505631001.",
+      "note": "",
+      "links": [
+        {
+          "label": "Colihue",
+          "url": "https://colihue.com.ar/producto/etica-demostrada-segun-el-orden-geometrico/"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Constitución de los Estados Unidos",
+      "sectionId": "obras-nombradas",
+      "author": "Convención de Filadelfia",
+      "chaptersLabel": "Capítulo 14",
+      "chapters": [
+        14
+      ],
+      "citation": "La Constitución de los Estados Unidos de América. Versión digital en castellano del Departamento de Estado de los Estados Unidos.",
+      "note": "Warburton menciona la Constitución al hablar de la influencia política de Locke.",
+      "links": [
+        {
+          "label": "Departamento de Estado de EE. UU.",
+          "url": "https://2021-2025.state.gov/wp-content/uploads/2020/05/SPA-Constiution.pdf"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Ensayo sobre el entendimiento humano",
+      "sectionId": "obras-nombradas",
+      "author": "John Locke",
+      "chaptersLabel": "Capítulo 14",
+      "chapters": [
+        14
+      ],
+      "citation": "México, FCE, 2.ª ed., 1999. Traducción de Edmundo O’Gorman. ISBN 9789681660420.",
+      "note": "El príncipe y el zapatero aparecen en el libro II, capítulo XXVII.",
+      "links": [
+        {
+          "label": "FCE",
+          "url": "https://www.fondodeculturaeconomica.com/Ficha/9789681660420/F"
+        },
+        {
+          "label": "Literatura en México",
+          "url": "https://www.elem.mx/obra/datos/231149"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Los viajes de Gulliver",
+      "sectionId": "obras-nombradas",
+      "author": "Jonathan Swift",
+      "chaptersLabel": "Capítulo 15",
+      "chapters": [
+        15
+      ],
+      "citation": "Buenos Aires, Losada, 1999. ISBN 9500392070.",
+      "note": "Warburton identifica a Swift como amigo de George Berkeley.",
+      "links": [
+        {
+          "label": "Universidad Nacional de La Matanza",
+          "url": "https://pergamo.unlam.edu.ar/pergamo/documento.php?id=PERGAMO.1.20432&recno=20432&ui=1"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "title": "Cándido",
+      "sectionId": "obras-nombradas",
+      "author": "Voltaire",
+      "chaptersLabel": "Capítulo 16",
+      "chapters": [
+        16
+      ],
+      "citation": "En Cándido, Zadig, Cartas filosóficas. Buenos Aires, Colihue, 2008. Traducción de Rogelio C. Paredes. ISBN 9789505630790.",
+      "note": "La edición también incluye una continuación apócrifa, identificada por la editorial.",
+      "links": [
+        {
+          "label": "Colihue",
+          "url": "https://colihue.com.ar/producto/candido-zadig-cartas-filosoficas/"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "title": "Investigación sobre el entendimiento humano",
+      "sectionId": "obras-nombradas",
+      "author": "David Hume",
+      "chaptersLabel": "Capítulo 17",
+      "chapters": [
+        17
+      ],
+      "citation": "Buenos Aires, Losada, 2010. Traducción de Gregorio Cantera Chamorro. ISBN 9789500397384.",
+      "note": "La sección X trata los milagros y la XI, la providencia. La frase evocada en el capítulo 32 procede del final de la sección XII.",
+      "links": [
+        {
+          "label": "Universidad Nacional de San Martín",
+          "url": "https://buscador.unsam.edu.ar/Record/40414/Details"
+        },
+        {
+          "label": "Losada",
+          "url": "https://editoriallosada.com/libro/investigacion-sobre-el-entendimiento-humano/"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "title": "Diálogos sobre la religión natural",
+      "sectionId": "obras-nombradas",
+      "author": "David Hume",
+      "chaptersLabel": "Capítulo 17",
+      "chapters": [
+        17
+      ],
+      "citation": "Diálogos sobre religión natural. México, FCE. ISBN 9786071602947.",
+      "note": "El sello mexicano omite el artículo «la» en el título de su edición.",
+      "links": [
+        {
+          "label": "FCE",
+          "url": "https://www.fondodeculturaeconomica.com/Ficha/9786071602947/F"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "title": "El contrato social",
+      "sectionId": "obras-nombradas",
+      "author": "Jean-Jacques Rousseau",
+      "chaptersLabel": "Capítulos 18, 27",
+      "chapters": [
+        18,
+        27
+      ],
+      "citation": "Buenos Aires, Colihue, 2017. Traducción de Gabriela Domecq. ISBN 9789505630370.",
+      "note": "Incluye el Manuscrito de Ginebra y el prólogo de Mariano Moreno a su traducción de 1810.",
+      "links": [
+        {
+          "label": "Colihue",
+          "url": "https://colihue.com.ar/producto/el-contrato-social/"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "title": "Crítica de la razón pura",
+      "sectionId": "obras-nombradas",
+      "author": "Immanuel Kant",
+      "chaptersLabel": "Capítulo 19",
+      "chapters": [
+        19
+      ],
+      "citation": "Buenos Aires, Colihue, 2009. Traducción de Mario Caimi. ISBN 9789505630493.",
+      "note": "Reúne los textos de las dos ediciones alemanas de 1781 y 1787.",
+      "links": [
+        {
+          "label": "Colihue",
+          "url": "https://colihue.com.ar/producto/critica-de-la-razon-pura/"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "title": "Don Quijote",
+      "sectionId": "obras-nombradas",
+      "author": "Miguel de Cervantes Saavedra",
+      "chaptersLabel": "Capítulo 21, nota 3",
+      "chapters": [
+        21,
+        3
+      ],
+      "citation": "El ingenioso hidalgo don Quijote de la Mancha, 2 tomos. Buenos Aires, Eudeba, 2.ª ed., 2005. Edición y notas de Celina Sabor de Cortazar e Isaías Lerner.",
+      "note": "La nota del traductor de Warburton explica el nombre inglés del asno de Sancho Panza.",
+      "links": [
+        {
+          "label": "Eudeba, tomo I",
+          "url": "https://eudeba.com.ar/productos/el-ingenioso-hidalgo-don-quijote-de-la-mancha-tomo-i/"
+        },
+        {
+          "label": "Eudeba, tomo II",
+          "url": "https://eudeba.com.ar/productos/el-ingenioso-hidalgo-don-quijote-de-la-mancha-tomo-ii/"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "title": "Fenomenología del espíritu",
+      "sectionId": "obras-nombradas",
+      "author": "Georg Wilhelm Friedrich Hegel",
+      "chaptersLabel": "Capítulo 22",
+      "chapters": [
+        22
+      ],
+      "citation": "México y Buenos Aires, FCE, 1966. Traducción de Wenceslao Roces.",
+      "note": "La relación entre amo y siervo se trata en la sección sobre la autoconciencia.",
+      "links": [
+        {
+          "label": "Catálogo ADABI",
+          "url": "https://koha.adabi.org.mx/cgi-bin/koha/opac-detail.pl?biblionumber=1013276&query_desc=su%3A%22F%C3%ADlosof%C3%ADa%22"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "title": "El mundo como voluntad y representación",
+      "sectionId": "obras-nombradas",
+      "author": "Arthur Schopenhauer",
+      "chaptersLabel": "Capítulo 23",
+      "chapters": [
+        23
+      ],
+      "citation": "Buenos Aires, Losada. Traducción de Eduardo Ovejero y Maury. ISBN 9789500395946.",
+      "note": "La ficha corresponde al volumen de 728 páginas. El mismo sello ofrece también una selección breve hecha por Thomas Mann.",
+      "links": [
+        {
+          "label": "Losada",
+          "url": "https://editoriallosada.com/libro/el-mundo-como-voluntad-y-representacion/"
+        },
+        {
+          "label": "Losada (2)",
+          "url": "https://editoriallosada.com/libro/el-mundo-como-voluntad-y-como-representacion/"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "title": "La fuerza que a través de la espoleta verde impulsa a la flor",
+      "sectionId": "obras-nombradas",
+      "author": "Dylan Thomas",
+      "chaptersLabel": "Capítulo 23",
+      "chapters": [
+        23
+      ],
+      "citation": "En Poemas completos. Buenos Aires, Corregidor. Traducción, prólogo y notas de Elizabeth Azcona Cranwell.",
+      "note": "La versión del primer verso cambia según el traductor. El original se reconoce por The force that through the green fuse drives the flower.",
+      "links": [
+        {
+          "label": "Buenos Aires Ciudad",
+          "url": "https://catalogobibliotecas.buenosaires.gob.ar/pergamo/opac.php?a=bsqMateria&n=821.111-1"
+        },
+        {
+          "label": "Círculo de Poesía",
+          "url": "https://circulodepoesia.com/wp-content/uploads/2009/06/galeria_dylanthomas.pdf"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "title": "Sobre la libertad",
+      "sectionId": "obras-nombradas",
+      "author": "John Stuart Mill",
+      "chaptersLabel": "Capítulo 24",
+      "chapters": [
+        24
+      ],
+      "citation": "Bernal, Universidad Nacional de Quilmes, en coedición con Prometeo. ISBN 9789875581975.",
+      "note": "La traducción toma como base la última edición aparecida en vida de Mill. Warburton destaca la colaboración de Harriet Taylor Mill.",
+      "links": [
+        {
+          "label": "Universidad Nacional de Quilmes",
+          "url": "https://ediciones.unq.edu.ar/191-sobre-la-libertad.html"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "title": "El sometimiento de las mujeres",
+      "sectionId": "obras-nombradas",
+      "author": "John Stuart Mill",
+      "chaptersLabel": "Capítulo 24",
+      "chapters": [
+        24
+      ],
+      "citation": "Buenos Aires, Losada. Traducción de Lucas Álvarez Canga. ISBN 9789500374057.",
+      "note": "The Subjection of Women también circula en castellano como La esclavitud femenina. Warburton menciona el aporte intelectual de Harriet Taylor Mill.",
+      "links": [
+        {
+          "label": "Losada",
+          "url": "https://editoriallosada.com/libro/el-sometimiento-de-las-mujeres/"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "title": "El origen de las especies",
+      "sectionId": "obras-nombradas",
+      "author": "Charles Darwin",
+      "chaptersLabel": "Capítulos 24, 25",
+      "chapters": [
+        24,
+        25
+      ],
+      "citation": "El origen de las especies por medio de la selección natural. México, UNAM. Traducción de Antonio de Zulueta.",
+      "note": "El capítulo 24 menciona su aparición en 1859 junto con Sobre la libertad. El capítulo 25 desarrolla la selección natural.",
+      "links": [
+        {
+          "label": "UNAM",
+          "url": "https://www.sdi.unam.mx/publicaciones/index.php/SDI_libros/catalog/book/2586"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "title": "Temor y temblor",
+      "sectionId": "obras-nombradas",
+      "author": "Søren Kierkegaard",
+      "chaptersLabel": "Capítulo 26",
+      "chapters": [
+        26
+      ],
+      "citation": "Buenos Aires, Losada. Traducción de Jaime Grinberg. ISBN 9789500392730.",
+      "note": "El original apareció en 1843 bajo el seudónimo Johannes de Silentio. El EPUB da 1842. La versión de Losada se tradujo del alemán.",
+      "links": [
+        {
+          "label": "Losada",
+          "url": "https://editoriallosada.com/libro/temor-y-temblor/"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "title": "O lo uno o lo otro",
+      "sectionId": "obras-nombradas",
+      "author": "Søren Kierkegaard",
+      "chaptersLabel": "Capítulo 26",
+      "chapters": [
+        26
+      ],
+      "citation": "O lo uno o lo otro. Un fragmento de vida, I y II. Madrid, Trotta. Edición castellana de Darío González y Begonya Saez Tajafuerce.",
+      "note": "El conjunto de dos volúmenes ofrece traducción íntegra del danés.",
+      "links": [
+        {
+          "label": "Universitat de València",
+          "url": "https://www.uv.es/capelo/O_lo_uno_o_lo_otro.html"
+        },
+        {
+          "label": "Trotta",
+          "url": "https://www.trotta.es/libros/o-lo-uno-o-lo-otro-un-fragmento-de-vida-ii/9788481648089/"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "title": "Manifiesto comunista",
+      "sectionId": "obras-nombradas",
+      "author": "Karl Marx y Friedrich Engels",
+      "chaptersLabel": "Capítulo 27",
+      "chapters": [
+        27
+      ],
+      "citation": "Buenos Aires, Siglo XXI Editores Argentina, 2017. Traducción revisada y anotada por Horacio Tarcus. ISBN 9789876297202.",
+      "note": "",
+      "links": [
+        {
+          "label": "Siglo XXI",
+          "url": "https://sigloxxieditores.com.ar/libro/manifiesto-comunista/"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "title": "Las variedades de la experiencia religiosa",
+      "sectionId": "obras-nombradas",
+      "author": "William James",
+      "chaptersLabel": "Capítulo 28",
+      "chapters": [
+        28
+      ],
+      "citation": "Buenos Aires, Hyspamérica, 1986. Traducción de José Francisco Yvars, con prólogo de Jorge Luis Borges.",
+      "note": "Recoge las conferencias Gifford sobre la experiencia religiosa individual.",
+      "links": [
+        {
+          "label": "Universidad de Navarra",
+          "url": "https://www.unav.es/gep/BibliografiaJames.html"
+        },
+        {
+          "label": "Educ.ar",
+          "url": "https://www.educ.ar/recursos/152337/las-variedades-de-la-experiencia-religiosa%2C-de-william-james"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "title": "La gaya ciencia",
+      "sectionId": "obras-nombradas",
+      "author": "Friedrich Nietzsche",
+      "chaptersLabel": "Capítulo 29",
+      "chapters": [
+        29
+      ],
+      "citation": "La ciencia jovial. «La gaya scienza». Valparaíso, Editorial UV, Universidad de Valparaíso, 2.ª ed., 2018. Traducción de José Jara. ISBN 9789562141994.",
+      "note": "El episodio del hombre con la linterna está en el parágrafo 125.",
+      "links": [
+        {
+          "label": "Editorial UV",
+          "url": "https://editorial.uv.cl/catalogo/pensamiento/63-la-ciencia-jovial"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "title": "Más allá del bien y del mal",
+      "sectionId": "obras-nombradas",
+      "author": "Friedrich Nietzsche",
+      "chaptersLabel": "Capítulo 29",
+      "chapters": [
+        29
+      ],
+      "citation": "Buenos Aires, Ediciones LEA. ISBN 9789877182378.",
+      "note": "El título aparece entre comillas en el EPUB.",
+      "links": [
+        {
+          "label": "Ediciones LEA",
+          "url": "https://www.edicioneslea.com/productos/mas-alla-del-bien-y-del-mal-friedrich-nietzsche"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "title": "La genealogía de la moral",
+      "sectionId": "obras-nombradas",
+      "author": "Friedrich Nietzsche",
+      "chaptersLabel": "Capítulo 29",
+      "chapters": [
+        29
+      ],
+      "citation": "Genealogía de la moral. Buenos Aires, Ediciones LEA.",
+      "note": "El primer tratado desarrolla la distinción histórica entre las dos formas de valorar que describe el capítulo.",
+      "links": [
+        {
+          "label": "Ediciones LEA",
+          "url": "https://edicioneslea.com/productos/genealogia-de-la-moral-friedrich-wilhelm-nietzsche"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "title": "Odisea",
+      "sectionId": "obras-nombradas",
+      "author": "Homero (atribución tradicional)",
+      "chaptersLabel": "Capítulo 29",
+      "chapters": [
+        29
+      ],
+      "citation": "Buenos Aires, Colihue, 2025. Traducción del griego de Marta Alesso. ISBN 9789877481020.",
+      "note": "",
+      "links": [
+        {
+          "label": "Colihue",
+          "url": "https://colihue.com.ar/producto/odisea/"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "title": "Ilíada",
+      "sectionId": "obras-nombradas",
+      "author": "Homero (atribución tradicional)",
+      "chaptersLabel": "Capítulo 29",
+      "chapters": [
+        29
+      ],
+      "citation": "México, UNAM, 2025. Versión rítmica del griego y notas de Rubén Bonifaz Nuño. Colección Bibliotheca Scriptorum Graecorum et Romanorum Mexicana.",
+      "note": "",
+      "links": [
+        {
+          "label": "UNAM",
+          "url": "https://scriptorum.humanidades.unam.mx/General/DetalleTitulo?item=220"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "title": "Así habló Zaratustra",
+      "sectionId": "obras-nombradas",
+      "author": "Friedrich Nietzsche",
+      "chaptersLabel": "Capítulo 29",
+      "chapters": [
+        29
+      ],
+      "citation": "Buenos Aires, Ediciones LEA. ISBN 9789877187335.",
+      "note": "",
+      "links": [
+        {
+          "label": "Ediciones LEA",
+          "url": "https://edicioneslea.com/productos/asi-hablo-zaratustra-friedrich-nietzsche"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "title": "La voluntad de poder",
+      "sectionId": "obras-nombradas",
+      "author": "Friedrich Nietzsche (fragmentos póstumos)",
+      "chaptersLabel": "Capítulo 29",
+      "chapters": [
+        29
+      ],
+      "citation": "La voluntad de dominio. Buenos Aires, Aguilar, edición de 1947–1951. Traducción de Eduardo Ovejero y Maury.",
+      "note": "El volumen histórico es una compilación editorial a cargo de Elisabeth Förster-Nietzsche y Peter Gast. Su organización es póstuma.",
+      "links": [
+        {
+          "label": "Universidad de Chile",
+          "url": "https://repositorio.uchile.cl/bitstream/handle/2250/132230/Obras-de-Nietzsche-traducidas-al-espanol.pdf"
+        },
+        {
+          "label": "UCASAL",
+          "url": "https://bibliotecas.ucasal.edu.ar/opac_css/index.php?id=70191&lvl=notice_display"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "title": "Matrimonio y moral",
+      "sectionId": "obras-nombradas",
+      "author": "Bertrand Russell",
+      "chaptersLabel": "Capítulo 31",
+      "chapters": [
+        31
+      ],
+      "citation": "Buenos Aires, Siglo Veinte, 1965. Versión castellana de León Rozitchner.",
+      "note": "",
+      "links": [
+        {
+          "label": "Gobierno de México",
+          "url": "https://catalogo.bibliotecasguanajuato.gob.mx/cgi-bin/koha/opac-search.pl?q=au%3A%22Russell%2C+Bertrand%2C%22"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "title": "Autobiografía",
+      "sectionId": "obras-nombradas",
+      "author": "John Stuart Mill",
+      "chaptersLabel": "Capítulo 31",
+      "chapters": [
+        31
+      ],
+      "citation": "Buenos Aires, Espasa-Calpe, 1948. Traducción de Juan Uña. Colección Austral, 83.",
+      "note": "Es la autobiografía que lee Bertrand Russell en el relato.",
+      "links": [
+        {
+          "label": "Catálogo CiNii",
+          "url": "https://ci.nii.ac.jp/ncid/BA60032177"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "title": "Lenguaje, verdad y lógica",
+      "sectionId": "obras-nombradas",
+      "author": "Alfred Jules Ayer",
+      "chaptersLabel": "Capítulo 32",
+      "chapters": [
+        32
+      ],
+      "citation": "Buenos Aires, Eudeba, 2.ª ed., 1965. Colección Ensayos.",
+      "note": "",
+      "links": [
+        {
+          "label": "Biblioteca Carlos Pellegrini",
+          "url": "https://cpel.opac.com.ar/pergamo/documento.php?id=CPEL.1.1942&recno=1942&ui=1"
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "title": "El segundo sexo",
+      "sectionId": "obras-nombradas",
+      "author": "Simone de Beauvoir",
+      "chaptersLabel": "Capítulo 33",
+      "chapters": [
+        33
+      ],
+      "citation": "Buenos Aires, Sudamericana, 1999. Traducción de Juan García Puente.",
+      "note": "",
+      "links": [
+        {
+          "label": "FLACSO",
+          "url": "https://www.flacso.edu.ec/biblio/shared/biblio_view.php?bibid=11264&tab=opac"
+        },
+        {
+          "label": "Universidad Nacional de La Plata",
+          "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/78181/Documento_completo.pdf?sequence=1"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "title": "El ser y la nada",
+      "sectionId": "obras-nombradas",
+      "author": "Jean-Paul Sartre",
+      "chaptersLabel": "Capítulo 33",
+      "chapters": [
+        33
+      ],
+      "citation": "Buenos Aires, Losada. Traducción de Juan Valmar. ISBN 9789500393072.",
+      "note": "",
+      "links": [
+        {
+          "label": "Losada",
+          "url": "https://editoriallosada.com/libro/el-ser-y-la-nada/"
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "title": "El existencialismo es un humanismo",
+      "sectionId": "obras-nombradas",
+      "author": "Jean-Paul Sartre",
+      "chaptersLabel": "Capítulo 33",
+      "chapters": [
+        33
+      ],
+      "citation": "Buenos Aires, Sur, 1973. Traducción de Victoria Prati de Fernández.",
+      "note": "Warburton lo presenta como conferencia. La edición citada circula también en la Universidad Nacional del Litoral.",
+      "links": [
+        {
+          "label": "Universidad Nacional del Litoral",
+          "url": "https://www.unl.edu.ar/ingreso/cursos/filosoficos/wp-content/uploads/sites/11/2016/11/Jean-Paul-Sartre-El-existencialismo-es-un-humanismo.pdf"
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "title": "Ser y tiempo",
+      "sectionId": "obras-nombradas",
+      "author": "Martin Heidegger",
+      "chaptersLabel": "Capítulo 35",
+      "chapters": [
+        35
+      ],
+      "citation": "El ser y el tiempo. México, FCE, 3.ª ed., 2022. ISBN 9786071675835.",
+      "note": "Sein und Zeit apareció en alemán en 1927. El capítulo del EPUB consigna 1962.",
+      "links": [
+        {
+          "label": "FCE",
+          "url": "https://www.fondodeculturaeconomica.com/Ficha/9786071675835/F"
+        },
+        {
+          "label": "Memoria Chilena",
+          "url": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0072014.pdf"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "title": "Eichmann en Jerusalén",
+      "sectionId": "obras-nombradas",
+      "author": "Hannah Arendt",
+      "chaptersLabel": "Capítulo 35",
+      "chapters": [
+        35
+      ],
+      "citation": "Eichmann en Jerusalén. Un estudio sobre la banalidad del mal. Buenos Aires, Debolsillo. ISBN 9789877253795.",
+      "note": "El libro reúne y desarrolla su cobertura del juicio para The New Yorker.",
+      "links": [
+        {
+          "label": "Fray Mocho",
+          "url": "https://www.fraymocho.com.ar/eichmann-en-jerusalen-b"
+        },
+        {
+          "label": "The New Yorker",
+          "url": "https://www.newyorker.com/magazine/1963/02/16/eichmann-in-jerusalem-i"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "title": "La estructura de las revoluciones científicas",
+      "sectionId": "obras-nombradas",
+      "author": "Thomas S. Kuhn",
+      "chaptersLabel": "Capítulo 36",
+      "chapters": [
+        36
+      ],
+      "citation": "México, FCE, colección Breviarios. ISBN 9786071608253.",
+      "note": "",
+      "links": [
+        {
+          "label": "FCE",
+          "url": "https://www.fondodeculturaeconomica.com/Ficha/9786071608253/F"
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "title": "Teoría de la justicia",
+      "sectionId": "obras-nombradas",
+      "author": "John Rawls",
+      "chaptersLabel": "Capítulo 38",
+      "chapters": [
+        38
+      ],
+      "citation": "México, FCE, 2.ª ed., 1995. ISBN 9789681646226.",
+      "note": "Aquí se desarrollan la posición original y el velo de la ignorancia.",
+      "links": [
+        {
+          "label": "FCE",
+          "url": "https://www.fondodeculturaeconomica.com/Ficha/9789681646226/F"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "title": "Liberación animal",
+      "sectionId": "obras-nombradas",
+      "author": "Peter Singer",
+      "chaptersLabel": "Capítulo 40",
+      "chapters": [
+        40
+      ],
+      "citation": "México, A.L.E.C.A., 1985, traducción de la obra de 1975. Otra edición en castellano de consulta es la de Trotta, Madrid, 1999. ISBN 8481642622.",
+      "note": "El propio Singer identifica la edición mexicana en su bibliografía.",
+      "links": [
+        {
+          "label": "Bibliografía de Singer",
+          "url": "https://www.petersinger.info/s/CV-Peter-Singer-Current.pdf"
+        },
+        {
+          "label": "Dialnet",
+          "url": "https://dialnet.unirioja.es/servlet/libro?codigo=306120"
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "title": "Apología de Sócrates",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Sócrates, a través de Platón",
+      "chaptersLabel": "Capítulo 1",
+      "chapters": [
+        1
+      ],
+      "citation": "Buenos Aires, Colihue, 2018. Edición bilingüe y traducción de Alejandro G. Vigo. ISBN 9789505630950.",
+      "note": "Para el oráculo de Delfos, el juicio y la defensa. Sócrates no dejó obra escrita.",
+      "links": [
+        {
+          "label": "Colihue",
+          "url": "https://colihue.com.ar/producto/apologia-de-socrates/"
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "title": "Pirrón y los pirrónicos",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Pirrón de Elis, a través de Diógenes Laercio",
+      "chaptersLabel": "Capítulo 3",
+      "chapters": [
+        3
+      ],
+      "citation": "Ideas y Valores, Universidad Nacional de Colombia, vol. 62, n.º 151, 2013, pp. 215–238. Traducción de Alfonso Correa Motta y Liliana Carolina Sánchez Castro.",
+      "note": "El narrador nombra al biógrafo. Esta edición reproduce el libro IX, 61–116, de las Vidas. Pirrón no dejó escritos.",
+      "links": [
+        {
+          "label": "Universidad Nacional de Colombia",
+          "url": "https://revistas.unal.edu.co/index.php/idval/article/view/38291"
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "title": "Carta a Idomeneo",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Epicuro",
+      "chaptersLabel": "Capítulo 4",
+      "chapters": [
+        4
+      ],
+      "citation": "En Diógenes Laercio, Vidas de los filósofos más ilustres, libro X, 22. México, Porrúa, colección Sepan Cuantos. Traducción de José Ortiz y Sanz.",
+      "note": "Es la carta que Epicuro escribió en su lecho de muerte. El capítulo menciona a un amigo sin identificarlo.",
+      "links": [
+        {
+          "label": "Literatura en México",
+          "url": "https://www.elem.mx/obra/datos/231114"
+        },
+        {
+          "label": "Catálogo ADABI",
+          "url": "https://www.adabi.org.mx/vufind/Record/1014941"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "title": "Carta a Meneceo",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Epicuro",
+      "chaptersLabel": "Capítulo 4",
+      "chapters": [
+        4
+      ],
+      "citation": "En Diógenes Laercio, Vidas de los filósofos más ilustres, libro X, 122–135. México, Porrúa.",
+      "note": "Permite leer en palabras de Epicuro el argumento sobre la muerte y la felicidad.",
+      "links": [
+        {
+          "label": "Literatura en México",
+          "url": "https://www.elem.mx/obra/datos/231114"
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "title": "Vida y doctrinas de Zenón",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Zenón de Citio, según Diógenes Laercio",
+      "chaptersLabel": "Capítulo 5",
+      "chapters": [
+        5
+      ],
+      "citation": "En Vida de los filósofos ilustres, sección sobre los estoicos, libro VII. Buenos Aires, Colihue. Traducción de Néstor L. Cordero. ISBN 9789505630967.",
+      "note": "El capítulo presenta al fundador de la escuela estoica. La fuente reúne testimonios y fragmentos.",
+      "links": [
+        {
+          "label": "Colihue",
+          "url": "https://colihue.com.ar/producto/vida-de-los-filosofos-ilustres/"
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "title": "Manual o Enquiridión",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Epícteto, recopilado por Arriano",
+      "chaptersLabel": "Capítulo 5",
+      "chapters": [
+        5
+      ],
+      "citation": "Manual de vida. Buenos Aires, El Ateneo, 2026. Con comentarios de Nicolás Grupe.",
+      "note": "El comienzo del Manual presenta la distinción entre lo que depende de nosotros y lo que escapa a nuestro control.",
+      "links": [
+        {
+          "label": "El Ateneo",
+          "url": "https://editorialelateneo.com.ar/libros/manual-de-vida"
+        },
+        {
+          "label": "El Ateneo (2)",
+          "url": "https://editorialelateneo.com.ar/descargas/Manual%20de%20Vida_Epicteto-Nico%20Grupe-1erCAP.pdf"
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "title": "De la brevedad de la vida",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Lucio Anneo Séneca",
+      "chaptersLabel": "Capítulo 5",
+      "chapters": [
+        5
+      ],
+      "citation": "En Tratados morales. México, UNAM, edición en un tomo, 2025. Traducción de José Manuel Gallegos Rocafull. ISBN 9786075872049.",
+      "note": "Warburton identifica el asunto del escrito al explicar cómo usamos nuestro tiempo.",
+      "links": [
+        {
+          "label": "UNAM",
+          "url": "https://divulgacion.humanidades.unam.mx/libros/tratados-morales-bsgrm-2025"
+        },
+        {
+          "label": "UNAM (2)",
+          "url": "https://iifilologicas.unam.mx/chiifl9/doku.php/tratados_morales_i"
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "title": "Aforismos",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Hipócrates y la tradición hipocrática",
+      "chaptersLabel": "Capítulo 5",
+      "chapters": [
+        5
+      ],
+      "citation": "En Tratados hipocráticos, vol. I. Madrid, Gredos, Biblioteca Clásica Gredos. Aforismo I, 1.",
+      "note": "De ahí procede la sentencia sobre la brevedad de la vida y la duración del arte.",
+      "links": [
+        {
+          "label": "Tratados hipocráticos",
+          "url": "https://www.greciaclasica.org.mx/pdf/Hipocrates_Tratados_hipocraticos_I.pdf"
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "title": "Respuesta en favor del insensato",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Gaunilo de Marmoutiers",
+      "chaptersLabel": "Capítulo 8",
+      "chapters": [
+        8
+      ],
+      "citation": "En Anselmo, Proslogion. Buenos Aires, Aguilar, 1966. Este volumen incluye también la réplica de Anselmo a Gaunilo.",
+      "note": "Es la objeción de la isla perfecta.",
+      "links": [
+        {
+          "label": "UCASAL",
+          "url": "https://bibliotecas.ucasal.edu.ar/opac_css/index.php?id=27044&lvl=notice_display"
+        },
+        {
+          "label": "Tecnos",
+          "url": "https://www.tecnos.es/libro/los-esenciales-de-la-filosofia/proslogion-con-las-replicas-de-gaunilon-y-anselmo-san-anselmo-de-canterbury-9788430949441/"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "title": "El concepto de lo mental",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Gilbert Ryle",
+      "chaptersLabel": "Capítulo 11",
+      "chapters": [
+        11
+      ],
+      "citation": "Buenos Aires, Paidós, 1967. Versión castellana de Eduardo Rabossi.",
+      "note": "El primer capítulo desarrolla la crítica al «fantasma en la máquina».",
+      "links": [
+        {
+          "label": "Universidad Nacional de San Martín",
+          "url": "https://buscador.unsam.edu.ar/Record/1647/Holdings"
+        },
+        {
+          "label": "datos.bne.es",
+          "url": "https://datos.bne.es/resource/XX2798229"
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "title": "Elementos de geometría",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Euclides",
+      "chaptersLabel": "Capítulo 13",
+      "chapters": [
+        13
+      ],
+      "citation": "Elementos de geometría. Libros I y II. México, UNAM. El inicio del libro I reúne definiciones, postulados y nociones comunes.",
+      "note": "Para el ejemplo de los ángulos interiores del triángulo, véase la proposición I, 32.",
+      "links": [
+        {
+          "label": "Literatura en México",
+          "url": "https://www.elem.mx/obra/datos/210564"
+        },
+        {
+          "label": "UNAM",
+          "url": "https://www.iifilologicas.unam.mx/chiifl9/doku.php/elementos_de_geometr%C3%ADa"
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "title": "Telegrama a Herbert S. Goldstein sobre el Dios de Spinoza",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Albert Einstein",
+      "chaptersLabel": "Capítulo 13",
+      "chapters": [
+        13
+      ],
+      "citation": "La formulación en castellano se encuentra en el capítulo 13. La agencia Jewish Telegraphic Agency publicó el contenido contemporáneamente en 1929.",
+      "note": "Es un mensaje breve a un rabino, mencionado en el EPUB como carta. Se enlaza el documento histórico en inglés y una versión breve en castellano.",
+      "links": [
+        {
+          "label": "Archivo de JTA",
+          "url": "https://www.jta.org/archive/professor-einstein-declares-his-faith-in-spinozas-god"
+        },
+        {
+          "label": "Texto en castellano",
+          "url": "https://www.escritas.org/es/t/24726/creo-en-el-dios-de-spinoza-que-se-revela-en-la-ar"
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "title": "Ensayos sobre las facultades intelectuales del hombre",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Thomas Reid",
+      "chaptersLabel": "Capítulo 14",
+      "chapters": [
+        14
+      ],
+      "citation": "Para leerlo en castellano, La filosofía del sentido común. Breve antología de textos de Thomas Reid. México, Universidad Autónoma Metropolitana, 2003. Selección y traducción de José Hernández Prado.",
+      "note": "El original discute la objeción del oficial valiente en el ensayo III, cap. VI. La edición mexicana es una antología de Reid.",
+      "links": [
+        {
+          "label": "Biblioteca Lucas Ortiz",
+          "url": "https://biblioteca.imced.edu.mx/opac_css/index.php?dcote=1&id=26&lcote=3&location=1&lvl=section_see&main=0&nbr_lignes=1076&nc=1&page=23&plettreaut=&ssub=0"
+        },
+        {
+          "label": "Original en inglés",
+          "url": "https://earlymoderntexts.com/assets/pdfs/reid1785essay3.pdf"
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "title": "Tratado sobre los principios del conocimiento humano",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "George Berkeley",
+      "chaptersLabel": "Capítulo 15",
+      "chapters": [
+        15
+      ],
+      "citation": "Buenos Aires, Losada, 1968. Traducción y estudio de Risieri Frondizi.",
+      "note": "La tesis de que existir, para los objetos sensibles, consiste en ser percibidos aparece al inicio de la primera parte.",
+      "links": [
+        {
+          "label": "Universidad Nacional de San Martín",
+          "url": "https://buscador.unsam.edu.ar/Record/271/Details"
+        },
+        {
+          "label": "Losada",
+          "url": "https://editoriallosada.com/libro/tratado-sobre-los-principios-del-conocimiento-humano/"
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "title": "Dos limericks sobre el árbol en el patio",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Ronald Knox (primera estrofa atribuida) y réplica de autoría discutida",
+      "chaptersLabel": "Capítulo 15",
+      "chapters": [
+        15
+      ],
+      "citation": "Versión castellana de ambas estrofas en el capítulo 15 del propio libro, traducido por Aleix Montoto. La nota 2 explica la forma estrófica.",
+      "note": "El EPUB no identifica a los versificadores. No conviene atribuirle estos versos del siglo XX a Berkeley.",
+      "links": [
+        {
+          "label": "Time",
+          "url": "https://content.time.com/time/subscriber/article/0%2C33009%2C809822-2%2C00.html"
+        },
+        {
+          "label": "Galaxia Gutenberg",
+          "url": "https://www.galaxiagutenberg.com/producto/una-pequena-historia-de-la-filosofia/"
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "title": "Verses on the Prospect of Planting Arts and Learning in America",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "George Berkeley",
+      "chaptersLabel": "Capítulo 15",
+      "chapters": [
+        15
+      ],
+      "citation": "El capítulo 15 traduce al castellano el verso citado. No pude documentar una edición íntegra en castellano del poema. El Eighteenth-Century Poetry Archive ofrece el original.",
+      "note": "Es el poema sobre América al que Warburton vincula el nombre de la universidad californiana.",
+      "links": [
+        {
+          "label": "Archivo de poesía",
+          "url": "https://www.eighteenthcenturypoetry.org/works/o5157-w0840.shtml"
+        },
+        {
+          "label": "Universidad de California",
+          "url": "https://math.berkeley.edu/about/history/viewpoints/berkeley"
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "title": "On Tar",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "George Berkeley",
+      "chaptersLabel": "Capítulo 15",
+      "chapters": [
+        15
+      ],
+      "citation": "Para el poema, la referencia localizada reproduce versos en inglés. En castellano se puede leer el tratado afín Siris. Empirismo e idealismo platónico en el siglo XVIII, editado por Miño y Dávila en Buenos Aires.",
+      "note": "El capítulo alude a un poema sobre el agua de alquitrán. La edición castellana de Siris corresponde al tratado en prosa. No pude confirmar una traducción publicada del poema.",
+      "links": [
+        {
+          "label": "Estudio en inglés",
+          "url": "https://e-library.sasuhieleekpoma.org/wp-content/uploads/2018/11/PHILOSOPHICAL-TALES-MICHEAL-COHEN.pdf"
+        },
+        {
+          "label": "Miño y Dávila",
+          "url": "https://minoydavila.com.ar/producto/siris-empirismo-e-idealismo-platonico-en-el-siglo-xviii/"
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "title": "Vida de Samuel Johnson",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "James Boswell sobre Samuel Johnson",
+      "chaptersLabel": "Capítulo 15",
+      "chapters": [
+        15
+      ],
+      "citation": "Barcelona, Acantilado. Edición en castellano de la biografía de Johnson.",
+      "note": "Es la fuente clásica de la anécdota de la patada a la piedra como réplica a Berkeley. Boswell reaparece por su visita a Hume en el capítulo 17.",
+      "links": [
+        {
+          "label": "Acantilado",
+          "url": "https://www.acantilado.es/catalogo/vida-de-samuel-johnson/"
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "title": "Ensayo sobre el hombre",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Alexander Pope",
+      "chaptersLabel": "Capítulo 16",
+      "chapters": [
+        16
+      ],
+      "citation": "En Ensayo sobre el hombre y otros escritos. Madrid, Cátedra. ISBN 9788437637112.",
+      "note": "La máxima optimista citada al abrir el capítulo cierra la primera epístola del poema.",
+      "links": [
+        {
+          "label": "Cátedra",
+          "url": "https://www.catedra.com/libro/letras-universales/ensayo-sobre-el-hombre-y-otros-escritos-alexander-pope-9788437637112/"
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "title": "Teodicea",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Gottfried Wilhelm Leibniz",
+      "chaptersLabel": "Capítulo 16",
+      "chapters": [
+        16
+      ],
+      "citation": "Teodicea. Ensayos sobre la bondad de Dios, la libertad del hombre y el origen del mal. Buenos Aires, Claridad.",
+      "note": "Para leer en Leibniz el optimismo filosófico que Voltaire satiriza en Cándido.",
+      "links": [
+        {
+          "label": "Sociedad Hebraica Argentina",
+          "url": "https://biblioteca.hebraica.org.ar/items/show/3505"
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "title": "The Friends of Voltaire",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Evelyn Beatrice Hall (S. G. Tallentyre)",
+      "chaptersLabel": "Capítulo 16",
+      "chapters": [
+        16
+      ],
+      "citation": "La frase sobre defender el derecho ajeno a expresarse aparece en castellano en el EPUB. El libro de Hall está disponible en inglés en Project Gutenberg. No pude verificar una edición castellana completa.",
+      "note": "Hall formuló la frase al caracterizar la actitud de Voltaire. En el capítulo se presenta con una atribución tentativa al filósofo.",
+      "links": [
+        {
+          "label": "Project Gutenberg",
+          "url": "https://www.gutenberg.org/ebooks/56618"
+        },
+        {
+          "label": "Nota de atribución",
+          "url": "https://quotepark.com/quotes/1925010-evelyn-beatrice-hall-i-disapprove-of-what-you-say-but-i-will-defend-to/"
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "title": "Fundamentación de la metafísica de las costumbres",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Immanuel Kant",
+      "chaptersLabel": "Capítulo 20",
+      "chapters": [
+        20
+      ],
+      "citation": "Buenos Aires, Losada. Edición castellana de la obra sobre el deber y el imperativo categórico.",
+      "note": "La segunda sección desarrolla la fórmula de la ley universal que Warburton explica mediante ejemplos.",
+      "links": [
+        {
+          "label": "Losada",
+          "url": "https://editoriallosada.com/libro/fundamentacion-de-la-metafisica-de-las-costumbres/"
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "title": "Sobre un presunto derecho de mentir por filantropía",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Immanuel Kant",
+      "chaptersLabel": "Capítulo 20",
+      "chapters": [
+        20
+      ],
+      "citation": "En Teoría y práctica. Madrid, Tecnos. ISBN 9788430943876.",
+      "note": "Es el texto para el ejemplo de la persona perseguida y el asesino que llama a la puerta.",
+      "links": [
+        {
+          "label": "Tecnos",
+          "url": "https://www.tecnos.es/libro/clasicos-del-pensamiento/teoria-y-practica-immanuel-kant-9788430943876/"
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "title": "Los principios de la moral y la legislación",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Jeremy Bentham",
+      "chaptersLabel": "Capítulo 21",
+      "chapters": [
+        21
+      ],
+      "citation": "Buenos Aires, Claridad. ISBN 9789506202330.",
+      "note": "Los capítulos I y IV presentan el principio de utilidad y el cálculo del placer y del dolor.",
+      "links": [
+        {
+          "label": "Claridad",
+          "url": "https://www.grupoclaridad.com.ar/product/los-principios-de-la-moral-y-la-legislacion/"
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "title": "El panóptico",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Jeremy Bentham",
+      "chaptersLabel": "Capítulo 21",
+      "chapters": [
+        21
+      ],
+      "citation": "Buenos Aires, Quadrata, 2005.",
+      "note": "El nombre que usa Warburton designa el proyecto de prisión. Esta edición da acceso al texto de Bentham sobre el proyecto.",
+      "links": [
+        {
+          "label": "secretariageneral.gov.co",
+          "url": "https://secretariageneral.gov.co/sites/default/files/documentos_informacion_ppe/2022-08/tesis_jorgesoto_web_07-06-2018_0.pdf"
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "title": "Teoría de las penas y de las recompensas",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Jeremy Bentham",
+      "chaptersLabel": "Capítulo 21",
+      "chapters": [
+        21
+      ],
+      "citation": "Edición digital en castellano de la Biblioteca Virtual Miguel de Cervantes.",
+      "note": "La sección sobre recompensas es el antecedente de la comparación entre el juego de alfileres (pushpin) y la poesía.",
+      "links": [
+        {
+          "label": "Biblioteca Virtual Cervantes",
+          "url": "https://www.cervantesvirtual.com/obra/teoria-de-las-penas-y-de-las-recompensas/"
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "title": "Anarquía, Estado y utopía",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Robert Nozick",
+      "chaptersLabel": "Capítulos 21, 38",
+      "chapters": [
+        21,
+        38
+      ],
+      "citation": "México, FCE. ISBN 9789681626495.",
+      "note": "La máquina de experiencias aparece en el capítulo 3. El ejemplo de los pagos voluntarios al deportista Wilt Chamberlain está en el 7.",
+      "links": [
+        {
+          "label": "FCE",
+          "url": "https://www.fondodeculturaeconomica.com/Ficha/9789681626495/F"
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "title": "Principios de la filosofía del derecho",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Georg Wilhelm Friedrich Hegel",
+      "chaptersLabel": "Capítulo 22",
+      "chapters": [
+        22
+      ],
+      "citation": "Buenos Aires, Sudamericana, 2004. Traducción de Juan Luis Vermal.",
+      "note": "La imagen del búho de Minerva que da título al capítulo procede del prefacio de esta obra.",
+      "links": [
+        {
+          "label": "Universidad Nacional de San Martín",
+          "url": "https://buscador.unsam.edu.ar/Record/510/Details"
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "title": "El utilitarismo",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "John Stuart Mill",
+      "chaptersLabel": "Capítulo 24",
+      "chapters": [
+        24
+      ],
+      "citation": "Buenos Aires, Losada. Edición castellana de Utilitarianism.",
+      "note": "El capítulo II contiene la comparación entre tipos de placer y el ejemplo de Sócrates insatisfecho.",
+      "links": [
+        {
+          "label": "Losada",
+          "url": "https://editoriallosada.com/libro/el-utilitarismo/"
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "title": "La peligrosa idea de Darwin",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Daniel C. Dennett",
+      "chaptersLabel": "Capítulo 25",
+      "chapters": [
+        25
+      ],
+      "citation": "Barcelona, Galaxia Gutenberg, 1999. ISBN 9788481092820.",
+      "note": "Para situar la valoración de la selección natural que Warburton atribuye a Dennett.",
+      "links": [
+        {
+          "label": "Ficha del libro",
+          "url": "https://books.google.com/books/about/La_peligrosa_idea_de_Darwin.html?id=3jjVPQAACAAJ"
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "title": "El relojero ciego",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Richard Dawkins",
+      "chaptersLabel": "Capítulo 25",
+      "chapters": [
+        25
+      ],
+      "citation": "Barcelona, Tusquets. ISBN 9788490661086.",
+      "note": "El comienzo de la obra vincula la teoría de Darwin con la posibilidad de sostener intelectualmente el ateísmo.",
+      "links": [
+        {
+          "label": "Marcial Pons",
+          "url": "https://www.marcialpons.es/libros/el-relojero-ciego/9788490661086/"
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "title": "Sobre la tendencia de las variedades a diferenciarse indefinidamente de la forma original",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Alfred Russel Wallace",
+      "chaptersLabel": "Capítulo 25",
+      "chapters": [
+        25
+      ],
+      "citation": "Versión castellana en la Revista de Filosofía de la Universidad de Costa Rica, vol. XL, n.º 101, anexo.",
+      "note": "Es el texto de 1858 que Wallace envió a Darwin. El primer enlace abre la traducción.",
+      "links": [
+        {
+          "label": "Universidad de Costa Rica",
+          "url": "https://inif.ucr.ac.cr/wp-content/uploads/2022/05/Vol.%20XL/No.%20101/anexo.pdf"
+        },
+        {
+          "label": "Gobierno de México",
+          "url": "https://biodiversidad.gob.mx/biodiversidad/curiosos/darwin-y-wallace"
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "title": "Carta a Asa Gray del 22 de mayo de 1860",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Charles Darwin",
+      "chaptersLabel": "Capítulo 25",
+      "chapters": [
+        25
+      ],
+      "citation": "El capítulo 25 traduce el pasaje sobre el perro y la mente de Newton. La Universidad de Cambridge conserva el texto íntegro en inglés como carta 2814.",
+      "note": "Para la correspondencia en castellano, Autobiografía y cartas escogidas, selección de Francis Darwin, Alianza, Madrid, 1984. Es una selección.",
+      "links": [
+        {
+          "label": "Archivo Darwin",
+          "url": "https://www.darwinproject.ac.uk/letter?docId=letters%2FDCP-LETT-2814.xml"
+        },
+        {
+          "label": "Catálogo ADABI",
+          "url": "https://www.adabi.org.mx/vufind/Record/1014724"
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "title": "Crítica del Programa de Gotha",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Karl Marx",
+      "chaptersLabel": "Capítulo 27",
+      "chapters": [
+        27
+      ],
+      "citation": "Buenos Aires, Colihue.",
+      "note": "Del apartado I procede la fórmula que vincula la aportación de cada persona con su capacidad y la distribución con sus necesidades.",
+      "links": [
+        {
+          "label": "Colihue",
+          "url": "https://colihue.com.ar/producto/critica-del-programa-de-gotha/"
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "title": "Introducción a la crítica de la filosofía del derecho de Hegel",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Karl Marx",
+      "chaptersLabel": "Capítulo 27",
+      "chapters": [
+        27
+      ],
+      "citation": "Contribución a la crítica de la filosofía del derecho de Hegel. Introducción (1844). Edición digital en castellano del archivo Escuela de Marxismo.",
+      "note": "Contiene la formulación sobre la religión y el opio que recuerda Warburton.",
+      "links": [
+        {
+          "label": "Texto en castellano",
+          "url": "https://marxismo.school/archivo/marx-engels/1844%20Contribuci%C3%B3n%20a%20la%20cr%C3%ADtica%20de%20la%20filosof%C3%ADa%20del%20derecho%20de%20Hegel.%20Introducci%C3%B3n"
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "title": "Discurso ante la tumba de Marx",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Friedrich Engels",
+      "chaptersLabel": "Capítulo 27",
+      "chapters": [
+        27
+      ],
+      "citation": "En Obras escogidas, Barcelona, 1938. Texto en castellano disponible en el Proyecto Filosofía en español.",
+      "note": "El capítulo cita la frase final del discurso del 17 de marzo de 1883.",
+      "links": [
+        {
+          "label": "Filosofía en español",
+          "url": "https://www.filosofia.org/cla/ome/eea_38b.htm"
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "title": "Pragmatismo",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "William James",
+      "chaptersLabel": "Capítulos 27, 28",
+      "chapters": [
+        27,
+        28
+      ],
+      "citation": "Buenos Aires, Losada. Traducción de Lucas Álvarez Canga. ISBN 9789500374170.",
+      "note": "En la segunda conferencia aparecen la disputa sobre la ardilla y la pregunta por las consecuencias prácticas de una diferencia conceptual.",
+      "links": [
+        {
+          "label": "Losada",
+          "url": "https://editoriallosada.com/libro/pragmatismo/"
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "title": "Cómo esclarecer nuestras ideas",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Charles S. Peirce",
+      "chaptersLabel": "Capítulo 28",
+      "chapters": [
+        28
+      ],
+      "citation": "En Obra filosófica reunida, tomo I. México, FCE. Hay también una traducción digital titulada Cómo tener ideas claras.",
+      "note": "Aquí se encuentra el ejemplo de la dureza y de qué contaría como prueba al aplicar un concepto. Warburton usa la fragilidad de un cristal para ilustrar el procedimiento.",
+      "links": [
+        {
+          "label": "UNAM",
+          "url": "https://servicios-galileo.filos.unam.mx/uploads/temarios/20252083608490021/Temas_Cont._de_Historia_de_la_FIlosofi%CC%81a_-_Miguel_A%CC%81_._Ferna%CC%81ndez_.pdf"
+        },
+        {
+          "label": "Universidad de Navarra",
+          "url": "https://www.unav.es/gep/TenerIdeasClarasJMarias.html"
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "title": "¿Esperanza o conocimiento? Una introducción al pragmatismo",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Richard Rorty",
+      "chaptersLabel": "Capítulo 28",
+      "chapters": [
+        28
+      ],
+      "citation": "Buenos Aires, FCE, 1997. Traducción de Eduardo Rabossi.",
+      "note": "Lectura para el giro que Rorty imprime a la idea de verdad al final del capítulo sobre James.",
+      "links": [
+        {
+          "label": "Universidad Nacional de La Plata",
+          "url": "https://www.memoria.fahce.unlp.edu.ar/library?a=d&c=libros&d=Jpm1919"
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "title": "La interpretación de los sueños",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Sigmund Freud",
+      "chaptersLabel": "Capítulo 30",
+      "chapters": [
+        30
+      ],
+      "citation": "En Obras completas, tomos IV y V. Buenos Aires, Amorrortu. Versión castellana de José L. Etcheverry.",
+      "note": "Es la obra pertinente para el contraste entre contenido manifiesto y latente y la tesis de la interpretación de los sueños como vía al inconsciente.",
+      "links": [
+        {
+          "label": "Amorrortu",
+          "url": "https://amorrortueditores.com/product/o-completas-s-freudvol-04/"
+        },
+        {
+          "label": "Catálogo de obras",
+          "url": "https://epbcn.com/bib/editorial/amorrortu/"
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "title": "Una dificultad del psicoanálisis",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Sigmund Freud",
+      "chaptersLabel": "Capítulo 30",
+      "chapters": [
+        30
+      ],
+      "citation": "En Obras completas, tomo XVII. Buenos Aires, Amorrortu.",
+      "note": "El paralelo entre Copérnico, Darwin y el psicoanálisis corresponde a las tres afrentas al amor propio humano que desarrolla este breve ensayo.",
+      "links": [
+        {
+          "label": "Amorrortu",
+          "url": "https://amorrortueditores.com/product/o-completas-s-freudvol-17/"
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "title": "Sobre el denotar",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Bertrand Russell",
+      "chaptersLabel": "Capítulo 31",
+      "chapters": [
+        31
+      ],
+      "citation": "En Thomas M. Simpson (comp.), Semántica filosófica: problemas y discusiones. Buenos Aires, Siglo XXI, 1973, pp. 29–48.",
+      "note": "El artículo original, On Denoting (1905), contiene el ejemplo del actual rey de Francia.",
+      "links": [
+        {
+          "label": "Estudio bibliográfico",
+          "url": "https://www.celapec.edu.mx/images/publicaciones/Beuchot_Puente_M_2023_Tramos_de_la_historia_filosfica.pdf"
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "title": "Teoría del objeto",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Alexius Meinong",
+      "chaptersLabel": "Capítulo 31",
+      "chapters": [
+        31
+      ],
+      "citation": "México, Instituto de Investigaciones Filosóficas de la UNAM, 1981. Colección Cuadernos de Crítica.",
+      "note": "Permite leer al interlocutor de Russell en la discusión sobre objetos que no existen.",
+      "links": [
+        {
+          "label": "UNAM",
+          "url": "https://www.filosoficas.unam.mx/catalogo/?autores=meinong-alexius"
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "title": "El mito de Sísifo",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Albert Camus",
+      "chaptersLabel": "Capítulo 33",
+      "chapters": [
+        33
+      ],
+      "citation": "Buenos Aires, Losada. Edición castellana del ensayo.",
+      "note": "Warburton nombra el mito griego y desarrolla la lectura de Camus. El título del ensayo se identifica a partir de ese pasaje.",
+      "links": [
+        {
+          "label": "Losada",
+          "url": "https://editoriallosada.com/libro/el-mito-de-sisifo-2/"
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "title": "Investigaciones filosóficas",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Ludwig Wittgenstein",
+      "chaptersLabel": "Capítulo 34",
+      "chapters": [
+        34
+      ],
+      "citation": "México, Instituto de Investigaciones Filosóficas de la UNAM. Edición castellana disponible en su catálogo.",
+      "note": "Para los juegos de lenguaje y el parecido de familia, §§ 65–71. Para el diario privado, § 258. Para el escarabajo en la caja, § 293.",
+      "links": [
+        {
+          "label": "UNAM",
+          "url": "https://www.filosoficas.unam.mx/catalogo/?publicaciones=investigaciones-filosoficas"
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "title": "La lógica de la investigación científica",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Karl Popper",
+      "chaptersLabel": "Capítulo 36",
+      "chapters": [
+        36
+      ],
+      "citation": "Madrid, Tecnos. Edición castellana. ISBN 9788430946075.",
+      "note": "Lectura para la falsabilidad y la crítica de la inducción. Warburton expone la tesis de Popper sin dar el título de un libro suyo.",
+      "links": [
+        {
+          "label": "Tecnos",
+          "url": "https://www.tecnos.es/libro/estructura-y-funcion/la-logica-de-la-investigacion-cientifica-karl-r-popper-9788430946075/"
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "title": "El problema del aborto y la doctrina del doble efecto",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Philippa Foot",
+      "chaptersLabel": "Capítulo 37",
+      "chapters": [
+        37
+      ],
+      "citation": "En Las virtudes y los vicios y otros ensayos de filosofía moral. México, UNAM. Traducción de Claudia Martínez. ISBN 9789683636256.",
+      "note": "Artículo de 1967 que introduce el caso del tranvía. La versión del dilema que relata Warburton recoge desarrollos posteriores.",
+      "links": [
+        {
+          "label": "Libros UNAM",
+          "url": "https://www.libros.unam.mx/gd-las-virtudes-y-los-vicios-y-otros-ensayos-de-filosofia-moral-9789683636256-libro.html"
+        },
+        {
+          "label": "Vista de la edición",
+          "url": "https://api.pageplace.de/preview/DT0400.9786078956654_A48629402/preview-9786078956654_A48629402.pdf"
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "title": "The Trolley Problem",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Judith Jarvis Thomson",
+      "chaptersLabel": "Capítulo 37",
+      "chapters": [
+        37
+      ],
+      "citation": "El ensayo se publicó en inglés en The Yale Law Journal, 1985. Para la variante del puente en castellano, véase el capítulo 37 o el Manual de ética profesional para la abogacía, dirigido por Eduardo Rivera López en Argentina.",
+      "note": "El enlace en castellano explica el caso. No pude confirmar una edición castellana completa del artículo de 1985.",
+      "links": [
+        {
+          "label": "Texto en inglés",
+          "url": "https://cps-vo.org/sites/cps-vo.org/files/cpsvo_file_nodes/Thomson_1985_The_Trolley_Problempdf.pdf"
+        },
+        {
+          "label": "Ediciones SAIJ",
+          "url": "https://www.saij.gob.ar/docs-f/ediciones/libros/etica-profesional_rivera-lopez.pdf"
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "title": "Una defensa del aborto",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Judith Jarvis Thomson",
+      "chaptersLabel": "Capítulo 37",
+      "chapters": [
+        37
+      ],
+      "citation": "En Margarita M. Valdés (comp.), Controversias sobre el aborto. México, UNAM y FCE, 2001.",
+      "note": "El violinista aparece en este ensayo de 1971. El segundo enlace ofrece una versión castellana de acceso abierto.",
+      "links": [
+        {
+          "label": "UNAM",
+          "url": "https://www.filosoficas.unam.mx/catalogo/?publicaciones=controversias-sobre-el-aborto"
+        },
+        {
+          "label": "Universidad de Costa Rica",
+          "url": "https://www.repositorio.ciem.ucr.ac.cr/bitstream/123456789/578/1/Una%20defensa%20del%20aborto.pdf"
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "title": "Computing Machinery and Intelligence",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Alan M. Turing",
+      "chaptersLabel": "Capítulo 39",
+      "chapters": [
+        39
+      ],
+      "citation": "¿Puede pensar una máquina? Valencia, Universidad de Valencia, Cuadernos Teorema, 1974. Versión de Manuel Garrido y Amador Antón.",
+      "note": "Es el artículo original de 1950 sobre el juego de imitación.",
+      "links": [
+        {
+          "label": "Biblioteca del MAEC",
+          "url": "https://biblioteca.exteriores.gob.es/bib/224097"
+        },
+        {
+          "label": "UNAM",
+          "url": "https://dianoia.filosoficas.unam.mx/index.php/dianoia/article/download/920/901/913"
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "title": "Mentes, cerebros y programas",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "John R. Searle",
+      "chaptersLabel": "Capítulo 39",
+      "chapters": [
+        39
+      ],
+      "citation": "En Margaret A. Boden (comp.), Filosofía de la inteligencia artificial. México, FCE, 1994, cap. III. Traducción del volumen de Guillermina Feher de la Torre.",
+      "note": "El experimento de la habitación china se publicó en este artículo en 1980.",
+      "links": [
+        {
+          "label": "Universidad de la Amazonía Peruana",
+          "url": "https://biblioteca.unapiquitos.edu.pe/cgi-bin/koha/opac-detail.pl?biblionumber=49130&shelfbrowse_itemnumber=66753"
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "title": "Hambre, riqueza y moralidad",
+      "sectionId": "pasajes-sin-titulo",
+      "author": "Peter Singer",
+      "chaptersLabel": "Capítulo 40",
+      "chapters": [
+        40
+      ],
+      "citation": "En Una vida ética. Escritos. Madrid, Taurus, 2002, pp. 135–147. La UNAM aloja el texto en castellano.",
+      "note": "El ejemplo del niño que se ahoga en un estanque procede de este artículo de 1972.",
+      "links": [
+        {
+          "label": "UNAM",
+          "url": "https://www.filosoficas.unam.mx/~gmom/etica2/Singer-Hambre_riqueza_moralidad.pdf"
+        },
+        {
+          "label": "Ficha del ensayo",
+          "url": "https://stafforini.com/works/singer-2002-hambre-riqueza-moralidad/"
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "title": "La escuela de Atenas",
+      "sectionId": "arte-y-referencias",
+      "author": "Rafael Sanzio",
+      "chaptersLabel": "Capítulo 2",
+      "chapters": [
+        2
+      ],
+      "citation": "Museos Vaticanos, ficha en castellano con reproducción del fresco de la Estancia de la Signatura.",
+      "note": "Warburton compara los gestos de Platón y Aristóteles en esta pintura.",
+      "links": [
+        {
+          "label": "Museos Vaticanos",
+          "url": "https://www.museivaticani.va/content/museivaticani/es/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html"
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "title": "Retrato escultórico de Voltaire",
+      "sectionId": "arte-y-referencias",
+      "author": "Jean-Antoine Houdon",
+      "chaptersLabel": "Capítulo 16",
+      "chapters": [
+        16
+      ],
+      "citation": "Catálogo de Paris Musées, con reproducciones de sus retratos de Voltaire.",
+      "note": "El capítulo describe la expresión de una escultura de Houdon. No especifica el título, el material ni el ejemplar.",
+      "links": [
+        {
+          "label": "Paris Musées",
+          "url": "https://www.parismuseescollections.paris.fr/es/node/245574"
+        },
+        {
+          "label": "Paris Musées (2)",
+          "url": "https://www.parismuseescollections.paris.fr/es/node/227259"
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "title": "Sinfonías",
+      "sectionId": "arte-y-referencias",
+      "author": "Ludwig van Beethoven",
+      "chaptersLabel": "Capítulos 23, 29",
+      "chapters": [
+        23,
+        29
+      ],
+      "citation": "El capítulo 23 sugiere escuchar una sinfonía sin precisar cuál. El Teatro Colón documenta en castellano un ciclo de las nueve sinfonías.",
+      "note": "El capítulo 29 vuelve a mencionar al compositor. No hay una obra musical individual identificada en estos pasajes.",
+      "links": [
+        {
+          "label": "Buenos Aires Ciudad",
+          "url": "https://buenosaires.gob.ar/gcaba_historico/noticias/las-nueve-sinfonias-de-beethoven-en-el-teatro-colon"
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "title": "Crónicas sobre Eichmann para The New Yorker",
+      "sectionId": "arte-y-referencias",
+      "author": "Hannah Arendt",
+      "chaptersLabel": "Capítulo 35",
+      "chapters": [
+        35
+      ],
+      "citation": "En castellano, Eichmann en Jerusalén, Buenos Aires, Debolsillo. ISBN 9789877253795. La revista conserva la primera entrega en inglés.",
+      "note": "Las crónicas son el antecedente periodístico del libro ya enumerado.",
+      "links": [
+        {
+          "label": "The New Yorker",
+          "url": "https://www.newyorker.com/magazine/1963/02/16/eichmann-in-jerusalem-i"
+        },
+        {
+          "label": "Fray Mocho",
+          "url": "https://www.fraymocho.com.ar/eichmann-en-jerusalen-b"
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "title": "Filosofía básica",
+      "sectionId": "arte-y-referencias",
+      "author": "Nigel Warburton",
+      "chaptersLabel": "Ficha de autor",
+      "chapters": [],
+      "citation": "Madrid, Cátedra, 2012. ISBN 9788437630700.",
+      "note": "Es la traducción de Philosophy: The Basics.",
+      "links": [
+        {
+          "label": "Cátedra",
+          "url": "https://www.catedra.com/libro/teorema-serie-mayor/filosofia-basica-nigel-warburton-9788437630700/"
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "title": "Pensar de la A a la Z",
+      "sectionId": "arte-y-referencias",
+      "author": "Nigel Warburton",
+      "chaptersLabel": "Ficha de autor",
+      "chapters": [],
+      "citation": "Barcelona, Gedisa, 2016. ISBN 9788416572373.",
+      "note": "El título original es Thinking from A to Z.",
+      "links": [
+        {
+          "label": "Popular Libros",
+          "url": "https://www.popularlibros.com/libro/pensar-de-la-a-a-la-z_1611779"
+        },
+        {
+          "label": "Gedisa",
+          "url": "https://www.gedisa.com/catalogo/GedisaCatalogo2017.pdf"
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "title": "Philosophy Bites",
+      "sectionId": "arte-y-referencias",
+      "author": "Nigel Warburton y David Edmonds",
+      "chaptersLabel": "Ficha de autor",
+      "chapters": [],
+      "citation": "El Institute of Philosophy de la Universidad de Londres enlaza el pódcast original en inglés.",
+      "note": "La ficha biográfica menciona el pódcast por su nombre y alude a dos libros de entrevistas. Las dos fichas siguientes identifican esos volúmenes.",
+      "links": [
+        {
+          "label": "Universidad de Londres",
+          "url": "https://philosophy.sas.ac.uk/centres-partnerships/philosophy-bites-podcast"
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "title": "Philosophy Bites (libro de entrevistas)",
+      "sectionId": "arte-y-referencias",
+      "author": "David Edmonds y Nigel Warburton",
+      "chaptersLabel": "Ficha de autor",
+      "chapters": [],
+      "citation": "Oxford University Press, 2010. Hay una reseña en castellano en Revista de Filosofía de la Universidad Iberoamericana, México.",
+      "note": "No pude verificar una traducción castellana completa de este volumen.",
+      "links": [
+        {
+          "label": "Ficha del libro",
+          "url": "https://books.google.com/books/about/Philosophy_Bites.html?id=uZbVvIjf5UoC"
+        },
+        {
+          "label": "sbs.com.ar",
+          "url": "https://www.sbs.com.ar/una-peque-c3-91a-historia-de-la-filosofia---nigel-warburton-8415472360/p"
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "title": "Philosophy Bites Back",
+      "sectionId": "arte-y-referencias",
+      "author": "David Edmonds y Nigel Warburton",
+      "chaptersLabel": "Ficha de autor",
+      "chapters": [],
+      "citation": "Oxford University Press, 2012. Edición en inglés del segundo volumen.",
+      "note": "Tampoco pude verificar una traducción castellana integral de esta continuación.",
+      "links": [
+        {
+          "label": "Oxford University Press",
+          "url": "https://www.oupjapan.co.jp/en/products/detail/12344"
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "title": "Everyday Philosophy",
+      "sectionId": "arte-y-referencias",
+      "author": "Nigel Warburton",
+      "chaptersLabel": "Ficha de autor",
+      "chapters": [],
+      "citation": "Columna de prensa. El archivo de Prospect conserva entregas originales en inglés.",
+      "note": "La nota biográfica la identifica como colaboración periódica. Puede leerse al mismo autor en castellano en Filosofía básica y Pensar de la A a la Z.",
+      "links": [
+        {
+          "label": "Prospect",
+          "url": "https://www.prospectmagazine.co.uk/views/columns/54830/everyday-philosophy-what-doesnt-kill-you...."
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "title": "Virtual Philosopher",
+      "sectionId": "arte-y-referencias",
+      "author": "Nigel Warburton",
+      "chaptersLabel": "Ficha de autor",
+      "chapters": [],
+      "citation": "Blog en inglés mencionado en la ficha del autor. La entrevista de Cambridge lo sitúa entre sus publicaciones digitales.",
+      "note": "No pude verificar una edición castellana del blog.",
+      "links": [
+        {
+          "label": "Cambridge",
+          "url": "https://www.cambridge.org/core/blog/2014/01/24/the-importance-of-clarity-in-philosophy-a-short-interview-with-nigel-warburton/"
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "title": "Breve historia del mundo",
+      "sectionId": "arte-y-referencias",
+      "author": "Ernst H. Gombrich",
+      "chaptersLabel": "Metadatos del EPUB",
+      "chapters": [],
+      "citation": "Barcelona, Ediciones Península. El sello ofrece asimismo una edición digital en su catálogo para Argentina.",
+      "note": "El título aparece en la reseña de Steven Poole recogida en la descripción editorial del archivo. Esa descripción incluye también una valoración firmada por Merryn Williams.",
+      "links": [
+        {
+          "label": "Editorial Planeta",
+          "url": "https://proapi.planetadelibros.com/descargas/sala-prensa-libro/sinopsis-y-biografia/117170/breve-historia-del-mundo.pdf?_locale=es"
+        },
+        {
+          "label": "Grupo Planeta",
+          "url": "https://tiendadigital.planetadelibros.com.ar/library/publication/breve-historia-del-mundo-1725654517"
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "title": "Hamlet",
+      "sectionId": "otros-autores",
+      "author": "William Shakespeare",
+      "chaptersLabel": "Capítulos 1, 2, 21, 28, 29",
+      "chapters": [
+        1,
+        2,
+        21,
+        28,
+        29
+      ],
+      "citation": "Buenos Aires, Losada.",
+      "note": "Warburton lo usa como ejemplo de poeta y dramaturgo en varios capítulos. Hamlet es una lectura sugerida para conocer su obra.",
+      "links": [
+        {
+          "label": "Losada",
+          "url": "https://editoriallosada.com/libro/hamlet/"
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "title": "Diálogos acerca de dos nuevas ciencias",
+      "sectionId": "otros-autores",
+      "author": "Galileo Galilei",
+      "chaptersLabel": "Capítulo 2",
+      "chapters": [
+        2
+      ],
+      "citation": "Buenos Aires, Losada.",
+      "note": "El capítulo lo presenta en relación con el movimiento de los cuerpos y la autoridad de Aristóteles.",
+      "links": [
+        {
+          "label": "Losada",
+          "url": "https://editoriallosada.com/libro/dialogos-acerca-de-dos-nuevas-ciencias/"
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "title": "Courage Under Fire",
+      "sectionId": "otros-autores",
+      "author": "James B. Stockdale",
+      "chaptersLabel": "Capítulo 5",
+      "chapters": [
+        5
+      ],
+      "citation": "Para su experiencia con el estoicismo, la Revista de Marina de Chile publicó un estudio en castellano (2020). El testimonio de Stockdale está en inglés en Hoover Institution.",
+      "note": "El relato del prisionero de guerra ejemplifica la recepción de Epícteto. El enlace en castellano es un estudio sobre él.",
+      "links": [
+        {
+          "label": "Revista de Marina",
+          "url": "https://revistamarina.cl/revistas/2020/5/jolguina.pdf"
+        },
+        {
+          "label": "Hoover Institution",
+          "url": "https://www.hoover.org/research/courage-under-fire-testing-epictetuss-doctrines-laboratory-human-behavior"
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "title": "Guía de los perplejos",
+      "sectionId": "otros-autores",
+      "author": "Moisés Maimónides",
+      "chaptersLabel": "Capítulo 6",
+      "chapters": [
+        6
+      ],
+      "citation": "México, Consejo Nacional para la Cultura y las Artes, colección Cien del Mundo, tres volúmenes.",
+      "note": "Se menciona como filósofo judío medieval.",
+      "links": [
+        {
+          "label": "Literatura en México",
+          "url": "https://www.elem.mx/obra/datos/226369"
+        },
+        {
+          "label": "Literatura en México (2)",
+          "url": "https://www.elem.mx/obra/datos/226371"
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "title": "Sobre metafísica",
+      "sectionId": "otros-autores",
+      "author": "Avicena (Ibn Sina)",
+      "chaptersLabel": "Capítulo 6",
+      "chapters": [
+        6
+      ],
+      "citation": "Sobre metafísica. Antología. Madrid, Revista de Occidente, 1950. Traducción del árabe de Miguel Cruz Hernández.",
+      "note": "Se menciona al presentar la filosofía medieval en lengua árabe.",
+      "links": [
+        {
+          "label": "Biblioteca del Seminario",
+          "url": "https://biblioteca.seminario.edu.uy/index.php?dcote=&id=34&lcote=0&location=1&lvl=section_see&main=&nb_per_page_custom=25&nbr_lignes=19635&nc=0&page=687&plettreaut=&ssub=0"
+        },
+        {
+          "label": "Universidad Católica Argentina",
+          "url": "https://wadmin.uca.edu.ar/public/ckeditor/Libros_ingresados_2009_1er._-_lista.pdf"
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "title": "Middlemarch",
+      "sectionId": "otros-autores",
+      "author": "George Eliot (Mary Ann Evans)",
+      "chaptersLabel": "Capítulo 13",
+      "chapters": [
+        13
+      ],
+      "citation": "Argentina, Del Fondo Editorial. Edición registrada por la Comisión Nacional de Bibliotecas Populares.",
+      "note": "Figura como traductora al inglés de la Ética de Spinoza. Middlemarch permite leer su propia obra en castellano.",
+      "links": [
+        {
+          "label": "CONABIP",
+          "url": "https://editoriales.conabip.gob.ar/novedades/middlemarch"
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "title": "El químico escéptico",
+      "sectionId": "otros-autores",
+      "author": "Robert Boyle",
+      "chaptersLabel": "Capítulo 14",
+      "chapters": [
+        14
+      ],
+      "citation": "Barcelona, Crítica. Traducción de Natalia Pérez-Galdós. ISBN 9788417067243.",
+      "note": "Boyle y Newton aparecen en el círculo científico de Locke.",
+      "links": [
+        {
+          "label": "Editorial Planeta",
+          "url": "https://www.planetadelibros.com/libro-el-quimico-esceptico/253467"
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "title": "Principios matemáticos de la filosofía natural",
+      "sectionId": "otros-autores",
+      "author": "Isaac Newton",
+      "chaptersLabel": "Capítulos 14, 25, 36",
+      "chapters": [
+        14,
+        25,
+        36
+      ],
+      "citation": "Madrid, Tecnos, 3.ª ed. ISBN 9788430951734.",
+      "note": "Warburton menciona su relación con Locke y vuelve sobre su física cuando explica el método científico.",
+      "links": [
+        {
+          "label": "Casa del Libro",
+          "url": "https://latam.casadellibro.com/libro-principios-matematicos-de-la-filosofia-natural-3-ed/9788430951734/1869150"
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "title": "Pensamientos sobre la educación",
+      "sectionId": "otros-autores",
+      "author": "John Locke",
+      "chaptersLabel": "Capítulos 14, 24",
+      "chapters": [
+        14,
+        24
+      ],
+      "citation": "Madrid, Akal.",
+      "note": "El capítulo 14 menciona sus escritos pedagógicos. El 24 recupera su influencia en James Mill.",
+      "links": [
+        {
+          "label": "Akal",
+          "url": "https://www.akal.com/libro/pensamientos-sobre-la-educacion_34799/"
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "title": "La historia de Rasselas, príncipe de Abisinia",
+      "sectionId": "otros-autores",
+      "author": "Samuel Johnson",
+      "chaptersLabel": "Capítulo 15",
+      "chapters": [
+        15
+      ],
+      "citation": "Buenos Aires, Centro Editor de América Latina, 1982, Biblioteca Básica Universal, 199.",
+      "note": "La anécdota de la piedra está documentada por Boswell. Rasselas es una obra propia de Johnson.",
+      "links": [
+        {
+          "label": "Bibliotecas de la UNPSJB",
+          "url": "https://sistema-biblio.unp.edu.ar/cgi-bin/koha/opac-search.pl?attempt=1&count=20&offset=180&q=ccl%3DProvider%3ACentro+Editor+de+America+Latina%2C+&sort_by=relevance"
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "title": "Escritos sobre la idea de virtud y sentido moral",
+      "sectionId": "otros-autores",
+      "author": "Francis Hutcheson",
+      "chaptersLabel": "Capítulo 21",
+      "chapters": [
+        21
+      ],
+      "citation": "Madrid, Centro de Estudios Políticos y Constitucionales, 1999. ISBN 8425910943.",
+      "note": "Aparece como precursor de Bentham.",
+      "links": [
+        {
+          "label": "Boletín Oficial del Estado",
+          "url": "https://tienda.boe.es/detail.php?id=978842591094400001"
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "title": "Filosofía de la historia universal",
+      "sectionId": "otros-autores",
+      "author": "G. W. F. Hegel",
+      "chaptersLabel": "Capítulo 22",
+      "chapters": [
+        22
+      ],
+      "citation": "Buenos Aires, Losada.",
+      "note": "Para el desarrollo histórico de la libertad que ocupa buena parte de este capítulo.",
+      "links": [
+        {
+          "label": "Losada",
+          "url": "https://editoriallosada.com/libro/filosofia-de-la-historia-universal/"
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "title": "Dhammapada",
+      "sectionId": "otros-autores",
+      "author": "Tradición budista",
+      "chaptersLabel": "Capítulo 23",
+      "chapters": [
+        23
+      ],
+      "citation": "Dhammapada. La esencia de la sabiduría budista. Buenos Aires, Sudamericana, 1967. Traducción directa del pali de Carmen Dragonetti.",
+      "note": "Lectura para la referencia a Buda y al sufrimiento. Es una colección de sentencias transmitidas por la tradición.",
+      "links": [
+        {
+          "label": "buddhispano.net",
+          "url": "https://buddhispano.net/sites/default/files/2019-05/HistoriasDhammapada.pdf"
+        },
+        {
+          "label": "sociedadteosoficaba.org.ar",
+          "url": "https://www.sociedadteosoficaba.org.ar/panel/materiales/14_21_03Revista_de_Estudios_Budistas-10.pdf"
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "title": "La muerte de Iván Ilich",
+      "sectionId": "otros-autores",
+      "author": "Lev Tolstói",
+      "chaptersLabel": "Capítulo 23",
+      "chapters": [
+        23
+      ],
+      "citation": "Buenos Aires, Losada.",
+      "note": "Es uno de los novelistas que Warburton vincula con la recepción de Schopenhauer.",
+      "links": [
+        {
+          "label": "Losada",
+          "url": "https://editoriallosada.com/libro/la-muerte-de-ivan-ilich/"
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "title": "Un amor de Swann",
+      "sectionId": "otros-autores",
+      "author": "Marcel Proust",
+      "chaptersLabel": "Capítulo 23",
+      "chapters": [
+        23
+      ],
+      "citation": "Buenos Aires, Losada. Traducción de Estela Canto.",
+      "note": "La edición permite leer por separado este relato de En busca del tiempo perdido. Warburton menciona al novelista.",
+      "links": [
+        {
+          "label": "Losada",
+          "url": "https://editoriallosada.com/libro/un-amor-de-swann/"
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "title": "La muerte en Venecia",
+      "sectionId": "otros-autores",
+      "author": "Thomas Mann",
+      "chaptersLabel": "Capítulo 23",
+      "chapters": [
+        23
+      ],
+      "citation": "En La muerte en Venecia. La sangre de los Welsungos. Buenos Aires, Losada.",
+      "note": "Para su relación directa con Schopenhauer, el mismo sello publicó además su selección de El mundo como voluntad y como representación, traducida por Xul Solar.",
+      "links": [
+        {
+          "label": "Losada",
+          "url": "https://editoriallosada.com/libro/la-muerte-en-venecia-la-sangre-de-los-welsungos/"
+        },
+        {
+          "label": "Losada (2)",
+          "url": "https://editoriallosada.com/libro/el-mundo-como-voluntad-y-como-representacion/"
+        }
+      ]
+    },
+    {
+      "id": 139,
+      "title": "Tess, la de los d’Urberville",
+      "sectionId": "otros-autores",
+      "author": "Thomas Hardy",
+      "chaptersLabel": "Capítulo 23",
+      "chapters": [
+        23
+      ],
+      "citation": "Madrid, Alianza. ISBN 9788411480413.",
+      "note": "Cuarto novelista mencionado por Warburton a propósito de Schopenhauer.",
+      "links": [
+        {
+          "label": "Alianza",
+          "url": "https://www.alianzaeditorial.es/libro/literatura/tess-la-de-los-d-urberville-thomas-hardy-9788411480413/"
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "title": "Autobiografía de John Stuart Mill",
+      "sectionId": "otros-autores",
+      "author": "James Mill, a través del testimonio de su hijo John Stuart Mill",
+      "chaptersLabel": "Capítulo 24",
+      "chapters": [
+        24
+      ],
+      "citation": "El relato de primera mano de su hijo se lee en Autobiografía, Buenos Aires, Espasa-Calpe, 1948. Para el pensamiento de James, véase el estudio en castellano de la Revista IUS, México.",
+      "note": "Warburton describe el programa educativo del padre. La autobiografía pertenece al hijo.",
+      "links": [
+        {
+          "label": "Catálogo CiNii",
+          "url": "https://ci.nii.ac.jp/ncid/BA60032177"
+        },
+        {
+          "label": "Revista IUS",
+          "url": "https://www.revistaius.com/index.php/ius/article/view/1029"
+        }
+      ]
+    },
+    {
+      "id": 141,
+      "title": "Ensayos sobre la igualdad sexual",
+      "sectionId": "otros-autores",
+      "author": "Harriet Taylor Mill",
+      "chaptersLabel": "Capítulo 24",
+      "chapters": [
+        24
+      ],
+      "citation": "Valencia, Universitat de València, Cátedra e Instituto de la Mujer, 2001. Edición de Neus Campillo y traducción de Carmen Martínez.",
+      "note": "Para conocer su intervención en el debate sobre igualdad, además del papel que le atribuye Warburton en los libros de Mill.",
+      "links": [
+        {
+          "label": "Universitat de València",
+          "url": "https://puv.uv.es/llibre/ensayos-sobre-la-igualdad-sexual.html"
+        }
+      ]
+    },
+    {
+      "id": 142,
+      "title": "Liberty, Equality, Fraternity",
+      "sectionId": "otros-autores",
+      "author": "James Fitzjames Stephen",
+      "chaptersLabel": "Capítulo 24",
+      "chapters": [
+        24
+      ],
+      "citation": "Para su crítica de la libertad en Mill, véase el capítulo sobre Stephen en Ciudadanía liberal y moralismo legal, Madrid, Centro de Estudios Políticos y Constitucionales. El original se puede leer en inglés en Liberty Fund.",
+      "note": "La lectura en castellano es un estudio sobre el autor. No pude confirmar una traducción completa de su libro.",
+      "links": [
+        {
+          "label": "Centro de Estudios Políticos",
+          "url": "https://www.cepc.gob.es/sites/default/files/2023-10/s-220-ciudadania-liberal-y-moralismo-legal.pdf"
+        },
+        {
+          "label": "Liberty Fund",
+          "url": "https://oll.libertyfund.org/titles/stephen-liberty-equality-fraternity-lf-ed"
+        }
+      ]
+    },
+    {
+      "id": 143,
+      "title": "Zoonomia, or the Laws of Organic Life",
+      "sectionId": "otros-autores",
+      "author": "Erasmus Darwin",
+      "chaptersLabel": "Capítulo 25",
+      "chapters": [
+        25
+      ],
+      "citation": "Sobre las ideas evolucionistas de Erasmus Darwin, véase El evolucionismo antes de Darwin, recurso en castellano de la UNAM. La Wellcome Collection conserva el original inglés de Zoonomia.",
+      "note": "El capítulo menciona sus ideas evolucionistas sin citar un escrito concreto.",
+      "links": [
+        {
+          "label": "UNAM",
+          "url": "https://seminariomodernidad.unam.mx/index.php/component/content/article/164-el-evolucionismo-antes-de-darwin?Itemid=101&catid=9"
+        },
+        {
+          "label": "Wellcome Collection",
+          "url": "https://wellcomecollection.org/works/jma5fbp6"
+        }
+      ]
+    },
+    {
+      "id": 144,
+      "title": "Debate de Oxford de 1860",
+      "sectionId": "otros-autores",
+      "author": "Thomas Henry Huxley y Samuel Wilberforce",
+      "chaptersLabel": "Capítulo 25",
+      "chapters": [
+        25
+      ],
+      "citation": "El Museo de Historia Natural de la Universidad de Oxford conserva la historia del debate. La Universidad de Murcia ofrece contexto en castellano.",
+      "note": "Warburton relata un intercambio oral. El material del museo permite cotejar cómo se transmitió la anécdota.",
+      "links": [
+        {
+          "label": "Museo de Oxford",
+          "url": "https://oumnh.ox.ac.uk/great-debate"
+        },
+        {
+          "label": "Universidad de Murcia",
+          "url": "https://webs.um.es/jalozate/lozanoteruel/Seminarios/Darwin_Evolucion.pdf"
+        }
+      ]
+    },
+    {
+      "id": 145,
+      "title": "Viajes del Adventure y el Beagle. Diarios",
+      "sectionId": "otros-autores",
+      "author": "Robert FitzRoy",
+      "chaptersLabel": "Capítulo 25",
+      "chapters": [
+        25
+      ],
+      "citation": "Santiago de Chile, Biblioteca Nacional de Chile. Edición en castellano del diario.",
+      "note": "Se menciona al capitán del Beagle y su reacción a las ideas de Darwin.",
+      "links": [
+        {
+          "label": "Biblioteca Nacional de Chile",
+          "url": "https://www.bibliotecanacional.gob.cl/publicaciones/viajes-del-adventure-y-el-beagle-diarios"
+        }
+      ]
+    },
+    {
+      "id": 146,
+      "title": "Una vuelta de tuerca",
+      "sectionId": "otros-autores",
+      "author": "Henry James",
+      "chaptersLabel": "Capítulo 28",
+      "chapters": [
+        28
+      ],
+      "citation": "Buenos Aires, Colihue.",
+      "note": "Warburton presenta al novelista como hermano de William James.",
+      "links": [
+        {
+          "label": "Colihue",
+          "url": "https://colihue.com.ar/producto/una-vuelta-de-tuerca/"
+        }
+      ]
+    },
+    {
+      "id": 147,
+      "title": "Sobre las revoluciones",
+      "sectionId": "otros-autores",
+      "author": "Nicolás Copérnico",
+      "chaptersLabel": "Capítulos 30, 36",
+      "chapters": [
+        30,
+        36
+      ],
+      "citation": "Madrid, Tecnos. ISBN 9788430949427.",
+      "note": "Aparece como ejemplo de un cambio en nuestra imagen del universo.",
+      "links": [
+        {
+          "label": "Tecnos",
+          "url": "https://www.tecnos.es/libro/clasicos-del-pensamiento/sobre-las-revoluciones-nicolas-copernico-9788430949427/"
+        }
+      ]
+    },
+    {
+      "id": 148,
+      "title": "Por qué no soy cristiano",
+      "sectionId": "otros-autores",
+      "author": "Bertrand Russell",
+      "chaptersLabel": "Capítulo 31",
+      "chapters": [
+        31
+      ],
+      "citation": "Buenos Aires, Edhasa. ISBN 9789876281683.",
+      "note": "Complementa el relato de su abandono de la creencia religiosa y su objeción al argumento de la primera causa.",
+      "links": [
+        {
+          "label": "Edhasa",
+          "url": "https://www.edhasa.com.ar/wp-content/uploads/integracion/capitulo/2023/07/9789876281683.pdf_uuid_64a6f1b6dc0883.74441693"
+        }
+      ]
+    },
+    {
+      "id": 149,
+      "title": "Manifiesto Russell–Einstein",
+      "sectionId": "otros-autores",
+      "author": "Bertrand Russell y Albert Einstein",
+      "chaptersLabel": "Capítulo 31",
+      "chapters": [
+        31
+      ],
+      "citation": "Versión castellana en La huella de Einstein, Fundación Española para la Ciencia y la Tecnología.",
+      "note": "Para el activismo pacifista de Russell. Warburton no identifica el documento del que procede la frase antibélica que reproduce.",
+      "links": [
+        {
+          "label": "FECYT",
+          "url": "https://www.fecyt.es/system/files/2024-08/lahuelladeeinstein.pdf"
+        }
+      ]
+    },
+    {
+      "id": 150,
+      "title": "Meditaciones cartesianas",
+      "sectionId": "otros-autores",
+      "author": "Edmund Husserl",
+      "chaptersLabel": "Capítulo 35",
+      "chapters": [
+        35
+      ],
+      "citation": "México, UNAM, Instituto de Investigaciones Filosóficas, 1942.",
+      "note": "Husserl aparece en relación con Heidegger, que le había dedicado Ser y tiempo.",
+      "links": [
+        {
+          "label": "UNAM",
+          "url": "https://www.filosoficas.unam.mx/catalogo/?publicaciones=meditaciones-cartesianas"
+        }
+      ]
+    },
+    {
+      "id": 151,
+      "title": "Sobre la teoría de la relatividad especial y general",
+      "sectionId": "otros-autores",
+      "author": "Albert Einstein",
+      "chaptersLabel": "Capítulo 36",
+      "chapters": [
+        36
+      ],
+      "citation": "Madrid, Alianza. Traducción de Miguel Paredes Larrucea.",
+      "note": "Para las predicciones de la relatividad que Warburton contrasta con la mecánica de Newton. El capítulo 13 presenta por separado su alusión a Spinoza.",
+      "links": [
+        {
+          "label": "marxists.org",
+          "url": "https://www.marxists.org/espanol/einstein/relatividad/einstein-sobre-la-teoria-de-la-relatividad.pdf"
+        }
+      ]
+    },
+    {
+      "id": 152,
+      "title": "August Kekulé: los sueños, la teoría estructural y el benceno",
+      "sectionId": "otros-autores",
+      "author": "August Kekulé, en un recurso de Uruguay Educa",
+      "chaptersLabel": "Capítulo 36",
+      "chapters": [
+        36
+      ],
+      "citation": "Uruguay Educa, Administración Nacional de Educación Pública. Recurso digital en castellano.",
+      "note": "Explica la anécdota científica que Warburton cuenta en el capítulo sobre Kuhn.",
+      "links": [
+        {
+          "label": "Uruguay Educa",
+          "url": "https://uruguayeduca.anep.edu.uy/recursos/educacion-media-superior/august-kekule-los-suenos-la-teoria-estructural-y-el-benceno"
+        }
+      ]
+    },
+    {
+      "id": 153,
+      "title": "Consejos a un joven científico",
+      "sectionId": "otros-autores",
+      "author": "Peter B. Medawar",
+      "chaptersLabel": "Capítulo 36",
+      "chapters": [
+        36
+      ],
+      "citation": "México, FCE, 3.ª ed., 2013.",
+      "note": "Warburton cita su valoración de Popper. El libro sirve para conocer el pensamiento científico del propio Medawar.",
+      "links": [
+        {
+          "label": "FCE",
+          "url": "https://www.fondodeculturaeconomica.com/Ficha/9789681613875/F"
+        }
+      ]
+    },
+    {
+      "id": 154,
+      "title": "Justicia. ¿Hacemos lo que debemos?",
+      "sectionId": "otros-autores",
+      "author": "Michael J. Sandel",
+      "chaptersLabel": "Capítulo 38",
+      "chapters": [
+        38
+      ],
+      "citation": "Barcelona, Debolsillo, reimpresión de 2023.",
+      "note": "El capítulo sobre la igualdad examina expresamente la teoría de Rawls.",
+      "links": [
+        {
+          "label": "Universidad Nacional de Lanús",
+          "url": "https://opac.unla.edu.ar/cgi-bin/koha/opac-detail.pl?biblionumber=181788&shelfbrowse_itemnumber=101820"
+        }
+      ]
+    },
+    {
+      "id": 155,
+      "title": "La pobreza en el mundo y los derechos humanos",
+      "sectionId": "otros-autores",
+      "author": "Thomas Pogge",
+      "chaptersLabel": "Capítulo 38",
+      "chapters": [
+        38
+      ],
+      "citation": "Barcelona, Paidós, 2005.",
+      "note": "Uno de los cuatro contemporáneos que Warburton presenta después de Rawls.",
+      "links": [
+        {
+          "label": "Universidad Nacional Australiana",
+          "url": "https://researchportalplus.anu.edu.au/en/publications/la-pobreza-en-el-mundo-y-los-derechos-humanos/"
+        }
+      ]
+    },
+    {
+      "id": 156,
+      "title": "Las fronteras de la justicia",
+      "sectionId": "otros-autores",
+      "author": "Martha C. Nussbaum",
+      "chaptersLabel": "Capítulo 38",
+      "chapters": [
+        38
+      ],
+      "citation": "Las fronteras de la justicia. Consideraciones sobre la exclusión. Barcelona, Paidós, 2007.",
+      "note": "Para leer su discusión sobre la justicia, la discapacidad y los límites del contrato social.",
+      "links": [
+        {
+          "label": "Biblioteca del MAEC",
+          "url": "https://biblioteca.exteriores.gob.es/bib/253359"
+        }
+      ]
+    },
+    {
+      "id": 157,
+      "title": "Filosofía política contemporánea. Una introducción",
+      "sectionId": "otros-autores",
+      "author": "Will Kymlicka",
+      "chaptersLabel": "Capítulo 38",
+      "chapters": [
+        38
+      ],
+      "citation": "Barcelona, Ariel, 1995.",
+      "note": "Expone, entre otras corrientes, el liberalismo igualitario que trata el capítulo 38.",
+      "links": [
+        {
+          "label": "Biblioteca Alboan",
+          "url": "https://centroderecursos.alboan.org/es/registros/1411-filosofia-politica-contemporanea-una"
+        }
+      ]
+    },
+    {
+      "id": 158,
+      "title": "Ética práctica",
+      "sectionId": "otros-autores",
+      "author": "Peter Singer",
+      "chaptersLabel": "Capítulo 40",
+      "chapters": [
+        40
+      ],
+      "citation": "Madrid, Akal. Traducción castellana de Practical Ethics.",
+      "note": "Para profundizar en los argumentos sobre el valor de la vida y la eutanasia que Warburton presenta hacia el cierre del capítulo.",
+      "links": [
+        {
+          "label": "Akal",
+          "url": "https://www.akal.com/libro/etica-practica_33587/"
+        }
+      ]
+    }
+  ]
+}
